@@ -53,16 +53,16 @@ Imperative code should be your _default_, your _first choice_ as of Java 7.  You
 Please be sure, when using Guava's functional utilities, that the traditional imperative way of doing things isn't more readable.  Try writing it out.  Was that so bad?  Was that more readable than the preposterously awkward functional approach you were about to try?
 
 # Functions and Predicates
-This article discusses only those Guava features dealing directly with `Function` and `Predicate`.  Some other utilities are associated with the "functional style," such as concatenation and other methods which return views in constant time.  Try looking in the [collection utilities](CollectionUtilitiesExplained.md) article.
+This article discusses only those Guava features dealing directly with `Function` and `Predicate`.  Some other utilities are associated with the "functional style," such as concatenation and other methods which return views in constant time.  Try looking in the [[collection utilities|CollectionUtilitiesExplained]] article.
 
 Guava provides two basic "functional" interfaces:
   * `Function<A, B>`, which has the single method `B apply(A input)`.  Instances of `Function` are generally expected to be referentially transparent -- no side effects -- and to be consistent with equals, that is, `a.equals(b)` implies that `function.apply(a).equals(function.apply(b))`.
   * `Predicate<T>`, which has the single method `boolean apply(T input)`.  Instances of `Predicate` are generally expected to be side-effect-free and consistent with equals.
 
 ### Special predicates
-Characters get their own specialized version of `Predicate`, <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/CharMatcher.html'><code>CharMatcher</code></a>, which is typically more efficient and more useful for those needs. `CharMatcher` already implements `Predicate<Character>`, and can be used correspondingly, while conversion from a `Predicate` to a `CharMatcher` can be done using <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/CharMatcher.html#forPredicate(com.google.common.base.Predicate)'><code>CharMatcher.forPredicate</code></a>.  Consult [the CharMatcher article](StringsExplained#CharMatcher.md) for details.
+Characters get their own specialized version of `Predicate`, <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/CharMatcher.html'><code>CharMatcher</code></a>, which is typically more efficient and more useful for those needs. `CharMatcher` already implements `Predicate<Character>`, and can be used correspondingly, while conversion from a `Predicate` to a `CharMatcher` can be done using <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/CharMatcher.html#forPredicate(com.google.common.base.Predicate)'><code>CharMatcher.forPredicate</code></a>.  Consult [[the CharMatcher article|StringsExplained#CharMatcher]] for details.
 
-Additionally, for comparable types and comparison-based predicates, most needs can be fulfilled using the `Range` type, which implements an immutable interval.  The `Range` type implements `Predicate`, testing containment in the range.  For example, `Ranges.atMost(2)` is a perfectly valid `Predicate<Integer>`.  More details on using ranges can be found [in the corresponding article](RangesExplained.md).
+Additionally, for comparable types and comparison-based predicates, most needs can be fulfilled using the `Range` type, which implements an immutable interval.  The `Range` type implements `Predicate`, testing containment in the range.  For example, `Ranges.atMost(2)` is a perfectly valid `Predicate<Integer>`.  More details on using ranges can be found [[in the corresponding article|RangesExplained]].
 
 ### Manipulating Functions and Predicates
 

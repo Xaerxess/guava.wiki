@@ -68,4 +68,4 @@ For this purpose, Guava provides <a href='http://docs.guava-libraries.googlecode
    }
 ```
 
-This fluent idiom is much more readable, less prone to accidental typos, and smart enough not to do more work than it must.  Additional comparison utilities can be found in Guava's "fluent Comparator" class Ordering, explained [here](OrderingExplained.md).
+This fluent idiom is much more readable, less prone to accidental typos, and smart enough not to do more work than it must.  Additional comparison utilities can be found in Guava's "fluent Comparator" class Ordering, explained [[here|OrderingExplained]].

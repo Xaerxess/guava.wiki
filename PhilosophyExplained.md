@@ -56,7 +56,7 @@ Beta APIs represent Guava features that we aren't ready to freeze for _whatever_
 
 That said, @Beta APIs are fully tested and supported, and treated with all the care and affection that the rest of Guava receives.
 
-The biggest connotation of the @Beta annotation is that annotated classes or methods are subject to change. They can be modified in any way, or even removed, at any time. If your code is a library itself (i.e. it is used on the CLASSPATH of users outside your own control), you should not use beta APIs, unless you repackage them (e.g. using [ProGuard](UsingProGuardWithGuava.md)).
+The biggest connotation of the @Beta annotation is that annotated classes or methods are subject to change. They can be modified in any way, or even removed, at any time. If your code is a library itself (i.e. it is used on the CLASSPATH of users outside your own control), you should not use beta APIs, unless you repackage them (e.g. using [[ProGuard|UsingProGuardWithGuava]]).
 
 All this said, @Beta features _tend_ to remain relatively stable.  If we decide to delete a @Beta feature, we will typically deprecate it for one release before deleting it.
 

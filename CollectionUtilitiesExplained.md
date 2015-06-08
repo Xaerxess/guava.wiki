@@ -13,12 +13,12 @@ Methods corresponding to a particular interface are grouped in a relatively intu
 | `Map`     | JDK           | <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Maps.html'><code>Maps</code></a> |
 | `SortedMap` | JDK           | <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Maps.html'><code>Maps</code></a> |
 | `Queue`   | JDK           | <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Queues.html'><code>Queues</code></a> |
-| [Multiset](NewCollectionTypesExplained#Multiset.md) | Guava         | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Multisets.html'><code>Multisets</code></a> |
-| [Multimap](NewCollectionTypesExplained#Multimap.md) | Guava         | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Multimaps.html'><code>Multimaps</code></a> |
-| [BiMap](NewCollectionTypesExplained#BiMap.md) | Guava         | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Maps.html'><code>Maps</code></a> |
-| [Table](NewCollectionTypesExplained#Table.md) | Guava         | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Tables.html'><code>Tables</code></a> |
+| [[Multiset|NewCollectionTypesExplained#Multiset]] | Guava         | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Multisets.html'><code>Multisets</code></a> |
+| [[Multimap|NewCollectionTypesExplained#Multimap]] | Guava         | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Multimaps.html'><code>Multimaps</code></a> |
+| [[BiMap|NewCollectionTypesExplained#BiMap]] | Guava         | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Maps.html'><code>Maps</code></a> |
+| [[Table|NewCollectionTypesExplained#Table]] | Guava         | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Tables.html'><code>Tables</code></a> |
 
-**_Looking for transform, filter, and the like?  That stuff is [here](FunctionalExplained.md), under functional idioms._**
+**_Looking for transform, filter, and the like?  That stuff is [[here|FunctionalExplained]], under functional idioms._**
 
 # Static constructors
 Before JDK 7, constructing new generic collections requires unpleasant code duplication:
@@ -69,13 +69,13 @@ The overwhelming majority of operations in the `Iterables` class are _lazy_: the
 
 As of Guava 12, `Iterables` is supplemented by the <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/FluentIterable.html'><code>FluentIterable</code></a> class, which wraps an `Iterable` and provides a "fluent" syntax for many of these operations.
 
-The following is a selection of the most commonly used utilities, although many of the more "functional" methods in `Iterables` are discussed in [Guava functional idioms](FunctionalExplained.md).
+The following is a selection of the most commonly used utilities, although many of the more "functional" methods in `Iterables` are discussed in [[Guava functional idioms|FunctionalExplained]].
 
 ### General
 | Method | Description | See Also |
 |:-------|:------------|:---------|
 | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Iterables.html#concat(java.lang.Iterable)'><code>concat(Iterable&lt;Iterable&gt;)</code></a> | Returns a lazy view of the concatenation of several iterables. | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Iterables.html#concat(java.lang.Iterable...)'><code>concat(Iterable...)</code></a> |
-| <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Iterables.html#frequency(java.lang.Iterable, java.lang.Object)'><code>frequency(Iterable, Object)</code></a> | Returns the number of occurrences of the object. | Compare `Collections.frequency(Collection, Object)`; see [Multiset](NewCollectionTypesExplained#Multiset.md) |
+| <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Iterables.html#frequency(java.lang.Iterable, java.lang.Object)'><code>frequency(Iterable, Object)</code></a> | Returns the number of occurrences of the object. | Compare `Collections.frequency(Collection, Object)`; see [[Multiset|NewCollectionTypesExplained#Multiset]] |
 | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Iterables.html#partition(java.lang.Iterable, int)'><code>partition(Iterable, int)</code></a> | Returns an unmodifiable view of the iterable partitioned into chunks of the specified size. | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Lists.html#partition(java.util.List, int)'><code>Lists.partition(List, int)</code></a>, <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Iterables.html#paddedPartition(java.lang.Iterable, int)'><code>paddedPartition(Iterable, int)</code></a> |
 | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Iterables.html#getFirst(java.lang.Iterable, T)'><code>getFirst(Iterable, T default)</code></a> | Returns the first element of the iterable, or the default value if empty. | Compare `Iterable.iterator().next()`<br><a href='http://docs.guava-libraries.googlecode.com/git-history/release12/javadoc/com/google/common/collect/FluentIterable.html#first()'><code>FluentIterable.first()</code></a> <br>
 <tr><td> <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Iterables.html#getLast(java.lang.Iterable)'><code>getLast(Iterable)</code></a> </td><td> Returns the last element of the iterable, or fails fast with a <code>NoSuchElementException</code> if it's empty.  </td><td> <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Iterables.html#getLast(java.lang.Iterable, T)'><code>getLast(Iterable, T default)</code></a><br><a href='http://docs.guava-libraries.googlecode.com/git-history/release12/javadoc/com/google/common/collect/FluentIterable.html#last()'><code>FluentIterable.last()</code></a> </td></tr>
@@ -114,7 +114,7 @@ _Each of these operations delegates to the corresponding `Collection` interface 
 | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Iterables.html#toString(java.lang.Iterable)'><code>toString(Iterable)</code></a> | `Collection.toString()`       | <a href='http://docs.guava-libraries.googlecode.com/git-history/release12/javadoc/com/google/common/collect/FluentIterable.html#toString()'><code>FluentIterable.toString()</code></a> |
 
 ### `FluentIterable`
-Besides the methods covered above and in the functional idioms [article](FunctionalExplained.md), `FluentIterable` has a few convenient methods for copying into an immutable collection:
+Besides the methods covered above and in the functional idioms [[article|FunctionalExplained]], `FluentIterable` has a few convenient methods for copying into an immutable collection:
 
 | `ImmutableList` | <a href='http://docs.guava-libraries.googlecode.com/git-history/release12/javadoc/com/google/common/collect/FluentIterable.html#toImmutableList()>`toImmutableList()`</a'> <br>
 <tr><td> <code>ImmutableSet</code> </td><td> <a href='http://docs.guava-libraries.googlecode.com/git-history/release12/javadoc/com/google/common/collect/FluentIterable.html#toImmutableSet()'><code>toImmutableSet()</code></a> </td></tr>

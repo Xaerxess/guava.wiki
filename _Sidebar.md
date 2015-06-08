@@ -1,111 +1,111 @@
-  * [Introduction](Home.md)
+  * [[Introduction|Home]]
   * Basic Utilities
-    * [Using/avoiding null](UsingAndAvoidingNullExplained.md)
-      * [Optional](UsingAndAvoidingNullExplained#Optional.md)
-    * [Preconditions](PreconditionsExplained.md)
-    * [Ordering](OrderingExplained.md)
-      * [Creation](OrderingExplained#Creation.md)
-      * [Chaining](OrderingExplained#Chaining.md)
-      * [Application](OrderingExplained#Application.md)
-    * [Object methods](CommonObjectUtilitiesExplained.md)
-      * [equals](CommonObjectUtilitiesExplained#equals.md)
-      * [hashCode](CommonObjectUtilitiesExplained#hashCode.md)
-      * [toString](CommonObjectUtilitiesExplained#toString.md)
+    * [[Using/avoiding null|UsingAndAvoidingNullExplained]]
+      * [[Optional|UsingAndAvoidingNullExplained#Optional]]
+    * [[Preconditions|PreconditionsExplained]]
+    * [[Ordering|OrderingExplained]]
+      * [[Creation|OrderingExplained#Creation]]
+      * [[Chaining|OrderingExplained#Chaining]]
+      * [[Application|OrderingExplained#Application]]
+    * [[Object methods|CommonObjectUtilitiesExplained]]
+      * [[equals|CommonObjectUtilitiesExplained#equals]]
+      * [[hashCode|CommonObjectUtilitiesExplained#hashCode]]
+      * [[toString|CommonObjectUtilitiesExplained#toString]]
       * [compare/compareTo](CommonObjectUtilitiesExplained#compare/compareTo.md)
-    * [Throwables](ThrowablesExplained.md)
+    * [[Throwables|ThrowablesExplained]]
   * Collections
-    * [Immutable collections](ImmutableCollectionsExplained.md)
-    * [New collection types](NewCollectionTypesExplained.md)
-      * [Multiset](NewCollectionTypesExplained#Multiset.md)
-      * [Multimap](NewCollectionTypesExplained#Multimap.md)
-      * [BiMap](NewCollectionTypesExplained#BiMap.md)
-      * [Table](NewCollectionTypesExplained#Table.md)
-      * [ClassToInstanceMap](NewCollectionTypesExplained#ClassToInstanceMap.md)
-      * [RangeSet](NewCollectionTypesExplained#RangeSet.md)
-    * [Utility Classes](CollectionUtilitiesExplained.md)
-      * [Iterables](CollectionUtilitiesExplained#Iterables.md)
-      * [Lists](CollectionUtilitiesExplained#Lists.md)
-      * [Sets](CollectionUtilitiesExplained#Sets.md)
-      * [Maps](CollectionUtilitiesExplained#Maps.md)
-      * [Multisets](CollectionUtilitiesExplained#Multisets.md)
-      * [Multimaps](CollectionUtilitiesExplained#Multimaps.md)
-      * [Tables](CollectionUtilitiesExplained#Tables.md)
-    * [Extension Utilities](CollectionHelpersExplained.md)
-      * [Forwarding Decorators](CollectionHelpersExplained#Forwarding_Decorators.md)
-      * [PeekingIterator](CollectionHelpersExplained#PeekingIterator.md)
-      * [AbstractIterator](CollectionHelpersExplained#AbstractIterator.md)
-  * [Caches](CachesExplained.md)
-    * [Applicability](CachesExplained#Applicability.md)
-    * [Population](CachesExplained#Population.md)
-    * [Eviction](CachesExplained#Eviction.md)
-      * [Removal Listeners](CachesExplained#Removal_Listeners.md)
-      * [Refresh](CachesExplained#Refresh.md)
-      * [Timed Eviction](CachesExplained#Timed_Eviction.md)
+    * [[Immutable collections|ImmutableCollectionsExplained]]
+    * [[New collection types|NewCollectionTypesExplained]]
+      * [[Multiset|NewCollectionTypesExplained#Multiset]]
+      * [[Multimap|NewCollectionTypesExplained#Multimap]]
+      * [[BiMap|NewCollectionTypesExplained#BiMap]]
+      * [[Table|NewCollectionTypesExplained#Table]]
+      * [[ClassToInstanceMap|NewCollectionTypesExplained#ClassToInstanceMap]]
+      * [[RangeSet|NewCollectionTypesExplained#RangeSet]]
+    * [[Utility Classes|CollectionUtilitiesExplained]]
+      * [[Iterables|CollectionUtilitiesExplained#Iterables]]
+      * [[Lists|CollectionUtilitiesExplained#Lists]]
+      * [[Sets|CollectionUtilitiesExplained#Sets]]
+      * [[Maps|CollectionUtilitiesExplained#Maps]]
+      * [[Multisets|CollectionUtilitiesExplained#Multisets]]
+      * [[Multimaps|CollectionUtilitiesExplained#Multimaps]]
+      * [[Tables|CollectionUtilitiesExplained#Tables]]
+    * [[Extension Utilities|CollectionHelpersExplained]]
+      * [[Forwarding Decorators|CollectionHelpersExplained#Forwarding_Decorators]]
+      * [[PeekingIterator|CollectionHelpersExplained#PeekingIterator]]
+      * [[AbstractIterator|CollectionHelpersExplained#AbstractIterator]]
+  * [[Caches|CachesExplained]]
+    * [[Applicability|CachesExplained#Applicability]]
+    * [[Population|CachesExplained#Population]]
+    * [[Eviction|CachesExplained#Eviction]]
+      * [[Removal Listeners|CachesExplained#Removal_Listeners]]
+      * [[Refresh|CachesExplained#Refresh]]
+      * [[Timed Eviction|CachesExplained#Timed_Eviction]]
       * [Size Caps](CachesExplained#Size-based_Eviction.md)
       * [Garbage Collection](CachesExplained#Reference-based_Eviction.md)
-      * [Explicit Removals](CachesExplained#Explicit_Removals.md)
-    * [Features](CachesExplained#Features.md)
-      * [Statistics](CachesExplained#Statistics.md)
-    * [Interruption](CachesExplained#Interruption.md)
-  * [Functional Idioms](FunctionalExplained.md)
-    * [Obtaining](FunctionalExplained#Functions_and_Predicates.md)
-    * [Using Predicates](FunctionalExplained#Predicates.md)
-    * [Using Functions](FunctionalExplained#Functions.md)
+      * [[Explicit Removals|CachesExplained#Explicit_Removals]]
+    * [[Features|CachesExplained#Features]]
+      * [[Statistics|CachesExplained#Statistics]]
+    * [[Interruption|CachesExplained#Interruption]]
+  * [[Functional Idioms|FunctionalExplained]]
+    * [[Obtaining|FunctionalExplained#Functions_and_Predicates]]
+    * [[Using Predicates|FunctionalExplained#Predicates]]
+    * [[Using Functions|FunctionalExplained#Functions]]
   * Concurrency
-    * [ListenableFuture](ListenableFutureExplained.md)
-    * [Service](ServiceExplained.md)
-      * [Using](ServiceExplained#Using_a_Service.md)
-      * [Implementations](ServiceExplained#Implementations.md)
-  * [Strings](StringsExplained.md)
-    * [Joiner](StringsExplained#Joiner.md)
-    * [Splitter](StringsExplained#Splitter.md)
-    * [CharMatcher](StringsExplained#CharMatcher.md)
-    * [Charsets](StringsExplained#Charsets.md)
+    * [[ListenableFuture|ListenableFutureExplained]]
+    * [[Service|ServiceExplained]]
+      * [[Using|ServiceExplained#Using_a_Service]]
+      * [[Implementations|ServiceExplained#Implementations]]
+  * [[Strings|StringsExplained]]
+    * [[Joiner|StringsExplained#Joiner]]
+    * [[Splitter|StringsExplained#Splitter]]
+    * [[CharMatcher|StringsExplained#CharMatcher]]
+    * [[Charsets|StringsExplained#Charsets]]
   * Networking
-    * [InternetDomainName](InternetDomainNameExplained.md)
-  * [Primitives](PrimitivesExplained.md)
-    * [Primitive arrays](PrimitivesExplained#Primitive_array_utilities.md)
-    * [General utilities](PrimitivesExplained#General_utility_methods.md)
-    * [Byte conversion](PrimitivesExplained#Byte_conversion_methods.md)
-    * [Unsigned support](PrimitivesExplained#Unsigned_support.md)
-  * [Ranges](RangesExplained.md)
-    * [Building](RangesExplained#Building_Ranges.md)
-    * [Operations](RangesExplained#Operations.md)
-    * [Discrete Domains](RangesExplained#Discrete_Domains.md)
-  * [I/O](IOExplained.md)
-    * [Closing Resources](ClosingResourcesExplained.md)
-  * [Hashing](HashingExplained.md)
-    * [BloomFilter](HashingExplained#BloomFilter.md)
-  * [EventBus](EventBusExplained.md)
-  * [Math](MathExplained.md)
-    * [Integral](MathExplained#Math_on_Integral_Types.md)
-      * [Overflow Checking](MathExplained#Checked_Arithmetic.md)
+    * [[InternetDomainName|InternetDomainNameExplained]]
+  * [[Primitives|PrimitivesExplained]]
+    * [[Primitive arrays|PrimitivesExplained#Primitive_array_utilities]]
+    * [[General utilities|PrimitivesExplained#General_utility_methods]]
+    * [[Byte conversion|PrimitivesExplained#Byte_conversion_methods]]
+    * [[Unsigned support|PrimitivesExplained#Unsigned_support]]
+  * [[Ranges|RangesExplained]]
+    * [[Building|RangesExplained#Building_Ranges]]
+    * [[Operations|RangesExplained#Operations]]
+    * [[Discrete Domains|RangesExplained#Discrete_Domains]]
+  * [[I/O|IOExplained]]
+    * [[Closing Resources|ClosingResourcesExplained]]
+  * [[Hashing|HashingExplained]]
+    * [[BloomFilter|HashingExplained#BloomFilter]]
+  * [[EventBus|EventBusExplained]]
+  * [[Math|MathExplained]]
+    * [[Integral|MathExplained#Math_on_Integral_Types]]
+      * [[Overflow Checking|MathExplained#Checked_Arithmetic]]
     * [Floating Point](MathExplained#Floating-point_arithmetic.md)
-  * [Reflection](ReflectionExplained.md)
-    * [TypeToken](ReflectionExplained#TypeToken.md)
-    * [Invokable](ReflectionExplained#Invokable.md)
-    * [Dynamic Proxies](ReflectionExplained#Dynamic_Proxies.md)
-    * [ClassPath](ReflectionExplained#ClassPath.md)
-  * [Releases](ReleaseHistory.md)
-    * [Release 18](Release18.md)
-    * [Release 17](Release17.md)
-    * [Release 16](Release16.md)
-    * [Release 15](Release15.md)
-    * [Release 14](Release14.md)
-    * [Release 13](Release13.md)
-    * [Release 12](Release12.md)
-    * [Release 11](Release11.md)
-    * [Release 10](Release10.md)
+  * [[Reflection|ReflectionExplained]]
+    * [[TypeToken|ReflectionExplained#TypeToken]]
+    * [[Invokable|ReflectionExplained#Invokable]]
+    * [[Dynamic Proxies|ReflectionExplained#Dynamic_Proxies]]
+    * [[ClassPath|ReflectionExplained#ClassPath]]
+  * [[Releases|ReleaseHistory]]
+    * [[Release 18|Release18]]
+    * [[Release 17|Release17]]
+    * [[Release 16|Release16]]
+    * [[Release 15|Release15]]
+    * [[Release 14|Release14]]
+    * [[Release 13|Release13]]
+    * [[Release 12|Release12]]
+    * [[Release 11|Release11]]
+    * [[Release 10|Release10]]
   * Tips
-    * [Philosophy](PhilosophyExplained.md)
-    * [Building with Guava](UseGuavaInYourBuild.md)
-    * [Shrinking JARs with ProGuard](UsingProGuardWithGuava.md)
-    * [Translating from Apache Commons](ApacheCommonCollectionsEquivalents.md)
-    * [Guava and Compatibility](Compatibility.md)
-    * [Idea Graveyard](IdeaGraveyard.md)
-    * [Friends of Guava](FriendsOfGuava.md)
-    * [How to Contribute](HowToContribute.md)
-  * [Glossary](GuavaTermsExplained.md)
+    * [[Philosophy|PhilosophyExplained]]
+    * [[Building with Guava|UseGuavaInYourBuild]]
+    * [[Shrinking JARs with ProGuard|UsingProGuardWithGuava]]
+    * [[Translating from Apache Commons|ApacheCommonCollectionsEquivalents]]
+    * [[Guava and Compatibility|Compatibility]]
+    * [[Idea Graveyard|IdeaGraveyard]]
+    * [[Friends of Guava|FriendsOfGuava]]
+    * [[How to Contribute|HowToContribute]]
+  * [[Glossary|GuavaTermsExplained]]
   * [Mailing List](http://groups.google.com/group/guava-discuss)
   * [Stack Overflow](http://stackoverflow.com/questions/tagged/guava)
   * [Footprint of JDK/Guava data structures](http://code.google.com/p/memory-measurer/wiki/ElementCostInDataStructures)

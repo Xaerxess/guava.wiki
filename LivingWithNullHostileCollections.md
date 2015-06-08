@@ -55,4 +55,4 @@ What if you find yourself wanting to put a null element into one of these null-h
   * Mask the nulls (this needs more detail)
   * Use `Optional<T>`
 
-See also [UsingAndAvoidingNullExplained](UsingAndAvoidingNullExplained.md).
+See also [[UsingAndAvoidingNullExplained|UsingAndAvoidingNullExplained]].

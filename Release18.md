@@ -50,7 +50,7 @@ To build a combined report of the API changes between release 18.0 and any older
 
   * `Hashing.crc32c()`
 
-`BloomFilter` no longer recognizes the system property `com.google.common.hash.BloomFilter.useMitz32` (see [Release 17 - A note on BloomFilter](Release17#A_note_on_BloomFilter.md) for more information).
+`BloomFilter` no longer recognizes the system property `com.google.common.hash.BloomFilter.useMitz32` (see [[Release 17 - A note on BloomFilter|Release17#A_note_on_BloomFilter]] for more information).
 
 #### common.io
 

@@ -66,7 +66,7 @@ Scala note: The Scala compiler, unlike the Java compiler, <a href='https://issue
 
 # Manual Dependencies
 
-You can also just manually download JARs for the classes, sources and javadocs. See the appropriate release page, e.g. [Release10](Release10.md).
+You can also just manually download JARs for the classes, sources and javadocs. See the appropriate release page, e.g. [[Release10|Release10]].
 
 # What about GWT?
 

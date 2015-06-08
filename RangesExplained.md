@@ -68,7 +68,7 @@ Range.range(1, CLOSED, 4, OPEN); // another way of writing Range.closedOpen(1, 4
 ```
 
 # Operations
-The fundamental operation of a `Range` is its [contains(C)](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#contains(C)) methods, which behaves exactly as you might expect.  Additionally, a `Range` may be used as a `Predicate`, and used in [functional idioms](FunctionalExplained.md).  Any `Range` also supports `containsAll(Iterable<? extends C>)`.
+The fundamental operation of a `Range` is its [contains(C)](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#contains(C)) methods, which behaves exactly as you might expect.  Additionally, a `Range` may be used as a `Predicate`, and used in [[functional idioms|FunctionalExplained]].  Any `Range` also supports `containsAll(Iterable<? extends C>)`.
 
 ```
 Range.closed(1, 3).contains(2); // returns true
@@ -108,14 +108,14 @@ The most basic relation on ranges is <a href='http://docs.guava-libraries.google
   * [4..5] does not enclose (3..6) **even though it contains every value contained by the latter range**, although use of discrete domains can address this (see below)
   * [3..6] does not enclose (1..1] **even though it contains every value contained by the latter range**
 
-`encloses` is a [partial ordering](GuavaTermsExplained#partial_ordering.md).
+`encloses` is a [[partial ordering|GuavaTermsExplained#partial_ordering]].
 
 Given this, `Range` provides the following operations:
 
 ### `isConnected`
 <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Range.html#isConnected(com.google.common.collect.Range)'><code>Range.isConnected(Range)</code></a>, which tests if these ranges are _connected_.  Specifically, `isConnected` tests if there is some range enclosed by both of these ranges, but this is equivalent to the mathematical definition that the union of the ranges must form a connected set (except in the special case of empty ranges).
 
-`isConnected` is a [reflexive](GuavaTermsExplained#reflexive.md), [symmetric](GuavaTermsExplained#symmetric.md) [relation](GuavaTermsExplained#relation.md).
+`isConnected` is a [[reflexive|GuavaTermsExplained#reflexive]], [[symmetric|GuavaTermsExplained#symmetric]] [[relation|GuavaTermsExplained#relation]].
 
 ```
 Range.closed(3, 5).isConnected(Range.open(5, 10)); // returns true
@@ -128,7 +128,7 @@ Range.closed(1, 5).isConnected(Range.closed(6, 10)); // returns false
 ### `intersection`
 <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#intersection(com.google.common.collect.Range)'><code>Range.intersection(Range)</code></a> returns the maximal range enclosed by both this range and other (which exists iff these ranges are connected), or if no such range exists, throws an `IllegalArgumentException`.
 
-`intersection` is a [commutative](GuavaTermsExplained#commutative.md), [associative](GuavaTermsExplained#associative.md) [operation](GuavaTermsExplained#binary_operation.md).
+`intersection` is a [[commutative|GuavaTermsExplained#commutative]], [[associative|GuavaTermsExplained#associative]] [[operation|GuavaTermsExplained#binary_operation]].
 
 ```
 Range.closed(3, 5).intersection(Range.open(5, 10)); // returns (5, 5]
@@ -141,7 +141,7 @@ Range.closed(1, 5).intersection(Range.closed(6, 10)); // throws IAE
 ### `span`
 <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#span(com.google.common.collect.Range)'><code>Range.span(Range)</code></a> returns the minimal range that encloses both this range and other.  If the ranges are both connected, this is their union.
 
-`span` is a [commutative](GuavaTermsExplained#commutative.md), [associative](GuavaTermsExplained#associative.md), and [closed](GuavaTermsExplained#closed.md) [operation](GuavaTermsExplained#binary_operation.md).
+`span` is a [[commutative|GuavaTermsExplained#commutative]], [[associative|GuavaTermsExplained#associative]], and [[closed|GuavaTermsExplained#closed]] [[operation|GuavaTermsExplained#binary_operation]].
 
 ```
 Range.closed(3, 5).span(Range.open(5, 10)); // returns [3, 10)

@@ -28,12 +28,12 @@ Filing feature requests is one of the most popular ways to contribute to Guava.
 
 Be aware, though: most feature requests are not accepted, not even if they're suggested by a full-time Guava team member.  The [feedback](http://stackoverflow.com/a/4543114/869736) from our users has said that they really appreciate Guava's high power-to-weight ratio.  It's important to us to keep Guava as easy to pick up and understand as we can.  That means boiling features down to compact but powerful abstractions, and controlling feature bloat carefully.
 
-Guava's main yardstick for evaluating features proposed features can be summed up as [utility times ubiquity](PhilosophyExplained#Utility_Times_Ubiquity.md).
+Guava's main yardstick for evaluating features proposed features can be summed up as [[utility times ubiquity|PhilosophyExplained#Utility_Times_Ubiquity]].
 
 #### Utility: compare with alternatives
 There is always _some_ alternative to adding this new feature to Guava, even if it's just forking Guava yourself.
 
-We want to see that new features have some significant advantage over the alternatives.  These advantages can take [many forms](PhilosophyExplained#Utility.md), but taking the time to discuss them in detail will make it much clearer why this feature should be added to Guava.
+We want to see that new features have some significant advantage over the alternatives.  These advantages can take [[many forms|PhilosophyExplained#Utility]], but taking the time to discuss them in detail will make it much clearer why this feature should be added to Guava.
 
 What helps the most is to have the following laid out clearly:
 
@@ -83,4 +83,4 @@ Contributing improvements in these areas is much easier, and much less of a hass
 Just email the `guava-discuss` mailing list with a summary of the improvements you'd like to make and why, and ask for a reviewer.  If the community agrees that it's a good change to make, code up the change and send it to your reviewer as above.  There's no need to write a feature request or anything.
 
 ### Getting Started
-Are you ready to start coding?  See [this page](ContributorSetUp.md) for instructions on how to get Guava checked out and building, and how to send in code for review.
+Are you ready to start coding?  See [[this page|ContributorSetUp]] for instructions on how to get Guava checked out and building, and how to send in code for review.

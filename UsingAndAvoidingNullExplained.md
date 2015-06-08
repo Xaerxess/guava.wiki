@@ -48,6 +48,7 @@ Each of these are static methods on `Optional`.
 
 ### Query methods
 Each of these are non-static methods on a particular `Optional<T>` value.
+
 | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Optional.html#isPresent()'><code>boolean isPresent()</code></a> | Returns `true` if this `Optional` contains a non-null instance. |
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------|
 | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Optional.html#get()'><code>T get()</code></a>                   | Returns the contained `T` instance, which must be present; otherwise, throws an `IllegalStateException`.|

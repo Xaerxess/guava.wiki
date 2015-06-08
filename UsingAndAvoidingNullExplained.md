@@ -41,16 +41,18 @@ We list some of the most common `Optional` operations here.
 ### Making an Optional
 Each of these are static methods on `Optional`.
 
-| <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Optional.html#of(T)'> <code>Optional.of(T)</code> </a> | Make an Optional containing the given non-null value, or fail fast on null. |
+| Method | Description |
 |:--------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------|
+| <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Optional.html#of(T)'> <code>Optional.of(T)</code> </a> | Make an Optional containing the given non-null value, or fail fast on null. |
 | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Optional.html#absent()'><code>Optional.absent()</code></a> | Return an absent Optional of some type.                                     |
 | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Optional.html#fromNullable(T)'><code>Optional.fromNullable(T)</code></a> | Turn the given possibly-null reference into an Optional, treating non-null as present and null as absent. |
 
 ### Query methods
 Each of these are non-static methods on a particular `Optional<T>` value.
 
-| <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Optional.html#isPresent()'><code>boolean isPresent()</code></a> | Returns `true` if this `Optional` contains a non-null instance. |
+| Method | Description |
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------|
+| <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Optional.html#isPresent()'><code>boolean isPresent()</code></a> | Returns `true` if this `Optional` contains a non-null instance. |
 | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Optional.html#get()'><code>T get()</code></a>                   | Returns the contained `T` instance, which must be present; otherwise, throws an `IllegalStateException`.|
 | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Optional.html#or(T)'><code>T or(T)</code></a>                   | Returns the present value in this `Optional`, or if there is none, returns the specified default. |
 | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Optional.html#orNull()'><code>T orNull()</code></a>             | Returns the present value in this `Optional`, or if there is none, returns `null`.  The inverse operation of `fromNullable`. |
@@ -69,8 +71,9 @@ Whenever you want a `null` value to be replaced with some default value instead,
 
 A couple of methods dealing with possibly-null `String` values are provided in `Strings`.  Specifically, we provide the aptly named:
 
-| <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Strings.html#emptyToNull(java.lang.String)'><code>emptyToNull(String)</code></a> |
+| Method |
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Strings.html#emptyToNull(java.lang.String)'><code>emptyToNull(String)</code></a> |
 | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Strings.html#isNullOrEmpty(java.lang.String)'><code>isNullOrEmpty(String)</code></a> |
 | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Strings.html#nullToEmpty(java.lang.String)'><code>nullToEmpty(String)</code></a> |
 

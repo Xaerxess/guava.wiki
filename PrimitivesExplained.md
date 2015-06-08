@@ -41,7 +41,7 @@ Primitive arrays are the most efficient way (in both memory and performance) to 
 | `int lastIndexOf(prim[] array, prim target)`  | Finds the index of the last appearance of the value `target` in `array`, or returns `-1` if no such value exists. | [List.lastIndexOf](http://docs.oracle.com/javase/6/docs/api/java/util/List.html#lastIndexOf(java.lang.Object)) | Sign-independent |
 | `prim min(prim... array)` | Returns the minimum _element_ of the array.  | [Collections.min](http://docs.oracle.com/javase/6/docs/api/java/util/Collections.html#min(java.util.Collection)) | Sign-dependent`**` |
 | `prim max(prim... array)` | Returns the maximum _element_ of the array. | [Collections.max](http://docs.oracle.com/javase/6/docs/api/java/util/Collections.html#max(java.util.Collection)) | Sign-dependent |
-| `String join(String separator, prim... array)` | Constructs a string containing the elements of `array`, separated by `separator`.  | [Joiner.on(separator).join](http://code.google.com/p/guava-libraries/wiki/StringsExplained#Joiner) | Sign-dependent |
+| `String join(String separator, prim... array)` | Constructs a string containing the elements of `array`, separated by `separator`.  | [Joiner.on(separator).join](http://code.google.com/p/guava-libraries/wiki/StringsExplained#joiner) | Sign-dependent |
 | `Comparator<prim[]> lexicographicalComparator()` | A comparator which compares primitive arrays lexicographically. | [Ordering.natural().lexicographical()](http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Ordering.html#lexicographical()) | Sign-dependent |
 
 `*` Sign-independent methods are present in: `Bytes`, `Shorts`, `Ints`, `Longs`, `Floats`, `Doubles`, `Chars`, `Booleans`.  _Not_ `UnsignedInts`, `UnsignedLongs`, `SignedBytes`, or `UnsignedBytes`.
@@ -60,7 +60,7 @@ Guava provides a number of basic utilities which were not part of JDK 6.  Some o
 
 `*`Here, integral types include `byte`, `short`, `int`, `long`.  Integral types do _not_ include `char`, `boolean`, `float`, or `double`.
 
-_Note:_ Rounding from `double` is provided in `com.google.common.math.DoubleMath`, and supports a variety of rounding modes.  See [[the article|MathExplained#Floating-point-arithmetic]] for details.
+_Note:_ Rounding from `double` is provided in `com.google.common.math.DoubleMath`, and supports a variety of rounding modes.  See [[the article|MathExplained#floating-point-arithmetic]] for details.
 
 # Byte conversion methods
 Guava provides methods to convert primitive types to and from byte array representations **in big-endian order**.  All methods are sign-independent, except that `Booleans` provides none of these methods.

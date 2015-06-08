@@ -28,12 +28,12 @@ Filing feature requests is one of the most popular ways to contribute to Guava.
 
 Be aware, though: most feature requests are not accepted, not even if they're suggested by a full-time Guava team member.  The [feedback](http://stackoverflow.com/a/4543114/869736) from our users has said that they really appreciate Guava's high power-to-weight ratio.  It's important to us to keep Guava as easy to pick up and understand as we can.  That means boiling features down to compact but powerful abstractions, and controlling feature bloat carefully.
 
-Guava's main yardstick for evaluating features proposed features can be summed up as [[utility times ubiquity|PhilosophyExplained#Utility-Times-Ubiquity]].
+Guava's main yardstick for evaluating features proposed features can be summed up as [[utility times ubiquity|PhilosophyExplained#utility-times-ubiquity]].
 
 #### Utility: compare with alternatives
 There is always _some_ alternative to adding this new feature to Guava, even if it's just forking Guava yourself.
 
-We want to see that new features have some significant advantage over the alternatives.  These advantages can take [[many forms|PhilosophyExplained#Utility]], but taking the time to discuss them in detail will make it much clearer why this feature should be added to Guava.
+We want to see that new features have some significant advantage over the alternatives.  These advantages can take [[many forms|PhilosophyExplained#utility]], but taking the time to discuss them in detail will make it much clearer why this feature should be added to Guava.
 
 What helps the most is to have the following laid out clearly:
 

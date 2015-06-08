@@ -208,7 +208,7 @@ String userForId = userId.inverse().get(id);
 | `EnumMap`          | `EnumMap`          | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/EnumBiMap.html'><code>EnumBiMap</code></a> |
 | `EnumMap`          | `HashMap`          | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/EnumHashBiMap.html'><code>EnumHashBiMap</code></a> |
 
-_Note:_ `BiMap` utilities like `synchronizedBiMap` live in [[`Maps`|CollectionUtilitiesExplained#Maps]].
+_Note:_ `BiMap` utilities like `synchronizedBiMap` live in [[`Maps`|CollectionUtilitiesExplained#maps]].
 
 # Table
 ```

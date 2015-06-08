@@ -82,7 +82,7 @@ They represent a partial cross product of two notions:
 
 To simplify this morass, we developed `CharMatcher`.
 
-Intuitively, you can think of a `CharMatcher` as representing a particular class of characters, like digits or whitespace.  Practically speaking, a `CharMatcher` is just a boolean predicate on characters -- indeed, `CharMatcher` implements [[Predicate&lt;Character&gt;|FunctionalExplained#Predicate]] -- but because it is so common to refer to "all whitespace characters" or "all lowercase letters," Guava provides this specialized syntax and API for characters.
+Intuitively, you can think of a `CharMatcher` as representing a particular class of characters, like digits or whitespace.  Practically speaking, a `CharMatcher` is just a boolean predicate on characters -- indeed, `CharMatcher` implements [[Predicate&lt;Character&gt;|FunctionalExplained#predicate]] -- but because it is so common to refer to "all whitespace characters" or "all lowercase letters," Guava provides this specialized syntax and API for characters.
 
 But the utility of a `CharMatcher` is in the _operations_ it lets you perform on occurrences of the specified class of characters: trimming, collapsing, removing, retaining, and much more.  An object of type `CharMatcher` represents notion 1: what constitutes a matching character?  It then provides many operations answering notion 2: what to do with those matching characters?  The result is that API complexity increases linearly for quadratically increasing flexibility and power.  Yay!
 

@@ -6,7 +6,7 @@ An **antisymmetric relation** is any [[relation|#relation]] such that `a.relatio
 
 ## associative
 
-An **associative operation** is any [[binary operation|#binary_operation]] for which `a.operation(b).operation(c)` always equals `a.operation(b.operation(c))`.
+An **associative operation** is any [[binary operation|#binary-operation]] for which `a.operation(b).operation(c)` always equals `a.operation(b.operation(c))`.
 
 ## binary operation
 
@@ -14,7 +14,7 @@ A binary operator (such as `+`), or a method of the form `static A operation(A f
 
 ## commutative
 
-An [[operation|#binary_operation]] is **commutative** if `a.operation(b)` always equals `b.operation(a)`.
+An [[operation|#binary-operation]] is **commutative** if `a.operation(b)` always equals `b.operation(a)`.
 
 See [[symmetric|#symmetric]] for the analogous property of relations.
 
@@ -36,7 +36,7 @@ A **lazy view** does not query the backing object until it absolutely has to.  F
 
 ## partial ordering
 
-A [[relation|#relation]] is said to be a **partial ordering** if it is [[reflexive|#reflexive]], [[transitive|#transitive]], and [[antisymmetric|#antisymmetric]].  If it also has the property that `a.relation(b) || b.relation(a)` for all `a` and `b`, it is a [[total ordering|#total_ordering]].
+A [[relation|#relation]] is said to be a **partial ordering** if it is [[reflexive|#reflexive]], [[transitive|#transitive]], and [[antisymmetric|#antisymmetric]].  If it also has the property that `a.relation(b) || b.relation(a)` for all `a` and `b`, it is a [[total ordering|#total-ordering]].
 
 ## primitive
 

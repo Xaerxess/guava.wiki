@@ -60,7 +60,7 @@ Guava provides a number of basic utilities which were not part of JDK 6.  Some o
 
 `*`Here, integral types include `byte`, `short`, `int`, `long`.  Integral types do _not_ include `char`, `boolean`, `float`, or `double`.
 
-_Note:_ Rounding from `double` is provided in `com.google.common.math.DoubleMath`, and supports a variety of rounding modes.  See [the article](MathExplained#Floating-point_arithmetic.md) for details.
+_Note:_ Rounding from `double` is provided in `com.google.common.math.DoubleMath`, and supports a variety of rounding modes.  See [[the article|MathExplained#Floating-point-arithmetic]] for details.
 
 # Byte conversion methods
 Guava provides methods to convert primitive types to and from byte array representations **in big-endian order**.  All methods are sign-independent, except that `Booleans` provides none of these methods.

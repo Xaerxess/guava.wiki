@@ -108,7 +108,7 @@ The most basic relation on ranges is <a href='http://docs.guava-libraries.google
   * [4..5] does not enclose (3..6) **even though it contains every value contained by the latter range**, although use of discrete domains can address this (see below)
   * [3..6] does not enclose (1..1] **even though it contains every value contained by the latter range**
 
-`encloses` is a [[partial ordering|GuavaTermsExplained#partial_ordering]].
+`encloses` is a [[partial ordering|GuavaTermsExplained#partial-ordering]].
 
 Given this, `Range` provides the following operations:
 
@@ -128,7 +128,7 @@ Range.closed(1, 5).isConnected(Range.closed(6, 10)); // returns false
 ### `intersection`
 <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#intersection(com.google.common.collect.Range)'><code>Range.intersection(Range)</code></a> returns the maximal range enclosed by both this range and other (which exists iff these ranges are connected), or if no such range exists, throws an `IllegalArgumentException`.
 
-`intersection` is a [[commutative|GuavaTermsExplained#commutative]], [[associative|GuavaTermsExplained#associative]] [[operation|GuavaTermsExplained#binary_operation]].
+`intersection` is a [[commutative|GuavaTermsExplained#commutative]], [[associative|GuavaTermsExplained#associative]] [[operation|GuavaTermsExplained#binary-operation]].
 
 ```
 Range.closed(3, 5).intersection(Range.open(5, 10)); // returns (5, 5]
@@ -141,7 +141,7 @@ Range.closed(1, 5).intersection(Range.closed(6, 10)); // throws IAE
 ### `span`
 <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#span(com.google.common.collect.Range)'><code>Range.span(Range)</code></a> returns the minimal range that encloses both this range and other.  If the ranges are both connected, this is their union.
 
-`span` is a [[commutative|GuavaTermsExplained#commutative]], [[associative|GuavaTermsExplained#associative]], and [[closed|GuavaTermsExplained#closed]] [[operation|GuavaTermsExplained#binary_operation]].
+`span` is a [[commutative|GuavaTermsExplained#commutative]], [[associative|GuavaTermsExplained#associative]], and [[closed|GuavaTermsExplained#closed]] [[operation|GuavaTermsExplained#binary-operation]].
 
 ```
 Range.closed(3, 5).span(Range.open(5, 10)); // returns [3, 10)

@@ -43,20 +43,20 @@ Each of these are static methods on `Optional`.
 
 | Method | Description |
 |:--------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------|
-| <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Optional.html#of(T)'> <code>Optional.of(T)</code> </a> | Make an Optional containing the given non-null value, or fail fast on null. |
-| <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Optional.html#absent()'><code>Optional.absent()</code></a> | Return an absent Optional of some type.                                     |
-| <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Optional.html#fromNullable(T)'><code>Optional.fromNullable(T)</code></a> | Turn the given possibly-null reference into an Optional, treating non-null as present and null as absent. |
+| <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/Optional.html#of(T)'> <code>Optional.of(T)</code> </a> | Make an Optional containing the given non-null value, or fail fast on null. |
+| <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/Optional.html#absent()'><code>Optional.absent()</code></a> | Return an absent Optional of some type.                                     |
+| <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/Optional.html#fromNullable(T)'><code>Optional.fromNullable(T)</code></a> | Turn the given possibly-null reference into an Optional, treating non-null as present and null as absent. |
 
 ### Query methods
 Each of these are non-static methods on a particular `Optional<T>` value.
 
 | Method | Description |
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------|
-| <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Optional.html#isPresent()'><code>boolean isPresent()</code></a> | Returns `true` if this `Optional` contains a non-null instance. |
-| <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Optional.html#get()'><code>T get()</code></a>                   | Returns the contained `T` instance, which must be present; otherwise, throws an `IllegalStateException`.|
-| <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Optional.html#or(T)'><code>T or(T)</code></a>                   | Returns the present value in this `Optional`, or if there is none, returns the specified default. |
-| <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Optional.html#orNull()'><code>T orNull()</code></a>             | Returns the present value in this `Optional`, or if there is none, returns `null`.  The inverse operation of `fromNullable`. |
-| <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Optional.html#asSet()'><code>Set&lt;T&gt; asSet()</code></a>    | Returns an immutable singleton `Set` containing the instance in this `Optional`, if there is one, or otherwise an empty immutable set. |
+| <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/Optional.html#isPresent()'><code>boolean isPresent()</code></a> | Returns `true` if this `Optional` contains a non-null instance. |
+| <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/Optional.html#get()'><code>T get()</code></a>                   | Returns the contained `T` instance, which must be present; otherwise, throws an `IllegalStateException`.|
+| <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/Optional.html#or(T)'><code>T or(T)</code></a>                   | Returns the present value in this `Optional`, or if there is none, returns the specified default. |
+| <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/Optional.html#orNull()'><code>T orNull()</code></a>             | Returns the present value in this `Optional`, or if there is none, returns `null`.  The inverse operation of `fromNullable`. |
+| <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/Optional.html#asSet()'><code>Set&lt;T&gt; asSet()</code></a>    | Returns an immutable singleton `Set` containing the instance in this `Optional`, if there is one, or otherwise an empty immutable set. |
 
 `Optional` provides several more handy utility methods besides these; consult the Javadoc for details.
 
@@ -67,14 +67,14 @@ This is especially relevant when you're **returning** values that may or may not
 
 ## Convenience methods
 
-Whenever you want a `null` value to be replaced with some default value instead, use <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Objects.html#firstNonNull(T, T)'><code>Objects.firstNonNull(T, T)</code></a>.  As the method name suggests, if both of the inputs are null, it fails fast with a `NullPointerException`.  If you are using an `Optional`, there are better alternatives -- e.g. `first.or(second)`.
+Whenever you want a `null` value to be replaced with some default value instead, use <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/Objects.html#firstNonNull(T, T)'><code>Objects.firstNonNull(T, T)</code></a>.  As the method name suggests, if both of the inputs are null, it fails fast with a `NullPointerException`.  If you are using an `Optional`, there are better alternatives -- e.g. `first.or(second)`.
 
 A couple of methods dealing with possibly-null `String` values are provided in `Strings`.  Specifically, we provide the aptly named:
 
 | Method |
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Strings.html#emptyToNull(java.lang.String)'><code>emptyToNull(String)</code></a> |
-| <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Strings.html#isNullOrEmpty(java.lang.String)'><code>isNullOrEmpty(String)</code></a> |
-| <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Strings.html#nullToEmpty(java.lang.String)'><code>nullToEmpty(String)</code></a> |
+| <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/Strings.html#emptyToNull(java.lang.String)'><code>emptyToNull(String)</code></a> |
+| <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/Strings.html#isNullOrEmpty(java.lang.String)'><code>isNullOrEmpty(String)</code></a> |
+| <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/Strings.html#nullToEmpty(java.lang.String)'><code>nullToEmpty(String)</code></a> |
 
 We would like to emphasize that these methods are primarily for interfacing with unpleasant APIs that equate null strings and empty strings.  Every time _you_ write code that conflates null strings and empty strings, the Guava team weeps.  (If null strings and empty strings mean actively different things, that's better, but treating them as the same thing is a disturbingly common code smell.)

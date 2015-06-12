@@ -6,11 +6,11 @@ Release 07 was released on September 22, 2010.
 
 Maven: [com.google.guava:guava:r07](http://repo2.maven.org/maven2/com/google/guava/guava/r07/) (Sorry, no GWT artifact in maven.)
 
-[API Documentation](http://guava-libraries.googlecode.com/svn/tags/release07/javadoc/index.html)
+[API Documentation](http://google.github.io/guava/releases/7.0/api/docs/)
 
 ## API Changes
 
-[Full JDiff Report](http://guava-libraries.googlecode.com/svn/tags/release07/javadoc/jdiff/changes.html) of changes since release 06
+[Full JDiff Report](http://google.github.io/guava/releases/7.0/api/diffs/) of changes since release 06
 
 To build a combined report of the API changes between release 07 and any older release, check out our source tree and run `svn/tags/release07/javadoc/jdiff/jdiff.sh` with the previous release number as argument (example: `jdiff.sh 04`).
 

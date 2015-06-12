@@ -1,6 +1,6 @@
 TODO: rewrite with more examples
 
-Guava's [Throwables](http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Throwables.html) utility can frequently simplify dealing with exceptions.
+Guava's [Throwables](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/Throwables.html) utility can frequently simplify dealing with exceptions.
 
 # Propagation
 Sometimes, when you catch an exception, you want to throw it back up to the next try/catch block.  This is frequently the case for `RuntimeException` or `Error` instances, which do not require try/catch blocks, but can be caught by try/catch blocks when you don't mean them to.
@@ -25,9 +25,9 @@ Here are quick summaries of the propagation methods provided by Guava:
 
 | Signature | Explanation |
 |:----------|:------------|
-| [RuntimeException propagate(Throwable)](http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Throwables.html#propagate(java.lang.Throwable)) | Propagates the throwable as-is if it is a `RuntimeException` or an `Error`, or wraps it in a `RuntimeException` and throws it otherwise.  Guaranteed to throw.  The return type is a `RuntimeException` so you can write `throw Throwables.propagate(t)` as above, and Java will realize that that line is guaranteed to throw an exception. |
+| [RuntimeException propagate(Throwable)](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/Throwables.html#propagate(java.lang.Throwable)) | Propagates the throwable as-is if it is a `RuntimeException` or an `Error`, or wraps it in a `RuntimeException` and throws it otherwise.  Guaranteed to throw.  The return type is a `RuntimeException` so you can write `throw Throwables.propagate(t)` as above, and Java will realize that that line is guaranteed to throw an exception. |
 | [void propagateIfInstanceOf(Throwable, Class<X extends Exception>) throws X](http://goo.gl/brIfv) | Propagates the throwable as-is, if and only if it is an instance of `X`. |
-| [void propagateIfPossible(Throwable)](http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Throwables.html#propagateIfPossible(java.lang.Throwable)) | Throws `throwable` as-is _only if_ it is a `RuntimeException` or an `Error`. |
+| [void propagateIfPossible(Throwable)](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/Throwables.html#propagateIfPossible(java.lang.Throwable)) | Throws `throwable` as-is _only if_ it is a `RuntimeException` or an `Error`. |
 | [void propagateIfPossible(Throwable, Class<X extends Throwable>) throws X](http://goo.gl/pgDJC) | Throws `throwable` as-is only if it is a `RuntimeException`, an `Error`, or an `X`. |
 
 ## Uses for `Throwables.propagate`
@@ -155,14 +155,14 @@ try {
 
 There are multiple things to consider here:
 
-  1. The cause may be a checked exception. See "Converting checked exceptions to unchecked exceptions" above. But what if the task is known not to throw a checked exception? (Maybe it's the result of a `Runnable`.) As discussed above, you can catch the exception and throw `AssertionError`; `propagate` has little more to offer. For `Future` in particular, also consider [Futures.get](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/util/concurrent/Futures.html#getUnchecked(java.util.concurrent.Future)). (TODO: say something about its additional InterruptedException behavior)
+  1. The cause may be a checked exception. See "Converting checked exceptions to unchecked exceptions" above. But what if the task is known not to throw a checked exception? (Maybe it's the result of a `Runnable`.) As discussed above, you can catch the exception and throw `AssertionError`; `propagate` has little more to offer. For `Future` in particular, also consider [Futures.get](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/util/concurrent/Futures.html#getUnchecked(java.util.concurrent.Future)). (TODO: say something about its additional InterruptedException behavior)
   1. The cause may be a non-`Exception`, non-`Error` `Throwable`. (Well, it's unlikely to actually be one, but the compiler would force you to consider the possibility if you tried to rethrow it directly.) See "Converting from `throws Throwable` to `throws Exception`" above.
   1. The cause may be an unchecked exception or error. If so, it will be rethrown directly. Unfortunately, its stack trace will reflect the thread in which the exception was originally created, not the thread in which it is currently propagating. It's typically best to have include both threads' stack traces available in the exception chain, as in the `ExecutionException` thrown by `get`. (This problem isn't really about `propagate`; it's about any code that rethrows an exception in a different thread.)
 
 # Causal Chain
 Guava makes it somewhat simpler to study the causal chain of an exception, providing three useful methods whose signatures are self-explanatory:
 
-| [Throwable getRootCause(Throwable)](http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Throwables.html#getRootCause(java.lang.Throwable)) |
+| [Throwable getRootCause(Throwable)](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/Throwables.html#getRootCause(java.lang.Throwable)) |
 |:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [List&lt;Throwable&gt; getCausalChain(Throwable)](http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Throwables.html#getCausalChain(java.lang.Throwable)) |
-| [String getStackTraceAsString(Throwable)](http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/base/Throwables.html#getStackTraceAsString(java.lang.Throwable)) |
+| [List&lt;Throwable&gt; getCausalChain(Throwable)](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/Throwables.html#getCausalChain(java.lang.Throwable)) |
+| [String getStackTraceAsString(Throwable)](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/Throwables.html#getStackTraceAsString(java.lang.Throwable)) |

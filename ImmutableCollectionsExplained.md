@@ -88,17 +88,17 @@ The returned `ImmutableList` is frequently -- not always, but frequently -- a co
 ## Where?
 | Interface | JDK or Guava? | Immutable Version |
 |:----------|:--------------|:------------------|
-| `Collection` | JDK           | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/ImmutableCollection.html'><code>ImmutableCollection</code></a> |
-| `List`    | JDK           | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/ImmutableList.html'><code>ImmutableList</code></a> |
-| `Set`     | JDK           | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/ImmutableSet.html'><code>ImmutableSet</code></a> |
-| `SortedSet`/`NavigableSet` | JDK           | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/ImmutableSortedSet.html'><code>ImmutableSortedSet</code></a> |
-| `Map`     | JDK           | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/ImmutableMap.html'><code>ImmutableMap</code></a> |
-| `SortedMap` | JDK           | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/ImmutableSortedMap.html'><code>ImmutableSortedMap</code></a> |
-| [[Multiset|NewCollectionTypesExplained#multiset]] | Guava         | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/ImmutableMultiset.html'><code>ImmutableMultiset</code></a> |
-| `SortedMultiset` | Guava         | <a href='http://docs.guava-libraries.googlecode.com/git-history/release12/javadoc/com/google/common/collect/ImmutableSortedMultiset.html'><code>ImmutableSortedMultiset</code></a> |
-| [[Multimap|NewCollectionTypesExplained#multimap]] | Guava         | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/ImmutableMultimap.html'><code>ImmutableMultimap</code></a> |
-| `ListMultimap` | Guava         | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/ImmutableListMultimap.html'><code>ImmutableListMultimap</code></a> |
-| `SetMultimap` | Guava         | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/ImmutableSetMultimap.html'><code>ImmutableSetMultimap</code></a> |
-| [[BiMap|NewCollectionTypesExplained#bimap]] | Guava         | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/ImmutableBiMap.html'><code>ImmutableBiMap</code></a> |
-| [[ClassToInstanceMap|NewCollectionTypesExplained#classtoinstancemap]] | Guava         | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/ImmutableClassToInstanceMap.html'><code>ImmutableClassToInstanceMap</code></a> |
-| [[Table|NewCollectionTypesExplained#table]] | Guava         | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/ImmutableTable.html'><code>ImmutableTable</code></a> |
+| `Collection` | JDK           | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ImmutableCollection.html'><code>ImmutableCollection</code></a> |
+| `List`    | JDK           | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ImmutableList.html'><code>ImmutableList</code></a> |
+| `Set`     | JDK           | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ImmutableSet.html'><code>ImmutableSet</code></a> |
+| `SortedSet`/`NavigableSet` | JDK           | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ImmutableSortedSet.html'><code>ImmutableSortedSet</code></a> |
+| `Map`     | JDK           | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ImmutableMap.html'><code>ImmutableMap</code></a> |
+| `SortedMap` | JDK           | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ImmutableSortedMap.html'><code>ImmutableSortedMap</code></a> |
+| [[Multiset|NewCollectionTypesExplained#multiset]] | Guava         | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ImmutableMultiset.html'><code>ImmutableMultiset</code></a> |
+| `SortedMultiset` | Guava         | <a href='http://google.github.io/guava/releases/12.0/api/docs/com/google/common/collect/ImmutableSortedMultiset.html'><code>ImmutableSortedMultiset</code></a> |
+| [[Multimap|NewCollectionTypesExplained#multimap]] | Guava         | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ImmutableMultimap.html'><code>ImmutableMultimap</code></a> |
+| `ListMultimap` | Guava         | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ImmutableListMultimap.html'><code>ImmutableListMultimap</code></a> |
+| `SetMultimap` | Guava         | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ImmutableSetMultimap.html'><code>ImmutableSetMultimap</code></a> |
+| [[BiMap|NewCollectionTypesExplained#bimap]] | Guava         | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ImmutableBiMap.html'><code>ImmutableBiMap</code></a> |
+| [[ClassToInstanceMap|NewCollectionTypesExplained#classtoinstancemap]] | Guava         | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ImmutableClassToInstanceMap.html'><code>ImmutableClassToInstanceMap</code></a> |
+| [[Table|NewCollectionTypesExplained#table]] | Guava         | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ImmutableTable.html'><code>ImmutableTable</code></a> |

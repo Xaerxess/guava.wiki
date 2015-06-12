@@ -29,7 +29,7 @@ To listen for a specific flavor of event (say, a `CustomerChangeEvent`)...
   * **...in traditional Java events:** implement an interface defined with the event -- such as `CustomerChangeEventListener`.
   * **...with `EventBus`:** create a method that accepts `CustomerChangeEvent` as its sole argument, and mark it with the 
 
-&lt;A HREF="http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/eventbus/Subscribe.html"&gt;
+&lt;A HREF="http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/eventbus/Subscribe.html"&gt;
 
 `Subscribe`
 
@@ -42,7 +42,7 @@ To register your listener methods with the event producers...
   * **...in traditional Java events:** pass your object to each producer's `registerCustomerChangeEventListener` method.  These methods are rarely defined in common interfaces, so in addition to knowing every possible producer, you must also know its type.
   * **...with `EventBus`:** pass your object to the 
 
-&lt;A HREF="http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/eventbus/EventBus.html#register(java.lang.Object)"&gt;
+&lt;A HREF="http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/eventbus/EventBus.html#register(java.lang.Object)"&gt;
 
 `EventBus.register(Object)`
 
@@ -60,7 +60,7 @@ To listen for and detect events that were dispatched without listeners...
   * **...in traditional Java events:** add code to each event-dispatching method (perhaps using AOP).
   * **...with `EventBus`:** subscribe to 
 
-&lt;A HREF="http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/eventbus/DeadEvent.html"&gt;
+&lt;A HREF="http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/eventbus/DeadEvent.html"&gt;
 
 `DeadEvent`
 
@@ -80,7 +80,7 @@ To dispatch an event to listeners...
   * **...in traditional Java events:** write a method to dispatch events to each event listener, including error isolation and (if desired) asynchronicity.
   * **...with `EventBus`:** pass the event object to an `EventBus`'s 
 
-&lt;A HREF="http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/eventbus/EventBus.html#post(java.lang.Object)"&gt;
+&lt;A HREF="http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/eventbus/EventBus.html#post(java.lang.Object)"&gt;
 
 `EventBus.post(Object)`
 
@@ -98,7 +98,7 @@ The `EventBus` system and code use the following terms to discuss event distribu
 |Listener|An object that wishes to receive events, by exposing <em>handler methods</em>.|
 |Handler method | A public method that the `EventBus` should use to deliver <em>posted</em> events.  Handler methods are marked by the 
 
-&lt;A HREF="http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/eventbus/Subscribe.html" title="annotation in com.google.common.eventbus"&gt;
+&lt;A HREF="http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/eventbus/Subscribe.html" title="annotation in com.google.common.eventbus"&gt;
 
 `Subscribe`
 

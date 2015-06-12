@@ -2,7 +2,7 @@
 
 Release 11.0 was released on December 18, 2011. Release 11.0.1 was released on January 9, 2012. Release 11.0.2 was released on February 22, 2012. (See ReleaseHistory.)
 
-[Full API Documentation](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/javadoc/index.html)
+[Full API Documentation](http://google.github.io/guava/releases/11.0.2/api/docs/)
 
 ## Using Guava in your project
 
@@ -19,7 +19,7 @@ If you don't use managed dependencies, you can also just manually download JARs 
 
 ## API Changes
 
-[Full JDiff Report](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/jdiff/changes.html) of changes since release 10.0.1
+[Full JDiff Report](http://google.github.io/guava/releases/11.0.2/api/diffs/) of changes since release 10.0.1
 
 To build a combined report of the API changes between release 11.0.2 and any older release, check out our docs tree and run `jdiff/jdiff.sh` with the previous release number as argument (example: `jdiff.sh 5.0`).
 
@@ -37,7 +37,7 @@ To build a combined report of the API changes between release 11.0.2 and any old
 
 ### LoadingCache split out of Cache
 
-The [Cache](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/javadoc/com/google/common/cache/Cache.html) methods related to automatic cache loading have been split out into the [LoadingCache](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/javadoc/com/google/common/cache/LoadingCache.html) interface. [CacheBuilder.build(CacheLoader)](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/javadoc/com/google/common/cache/CacheBuilder.html#build(com.google.common.cache.CacheLoader)) now returns a LoadingCache, and [CacheBuilder.build()](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/javadoc/com/google/common/cache/CacheBuilder.html#build()) was introduced, which returns a Cache.
+The [Cache](http://google.github.io/guava/releases/11.0.2/api/docs/com/google/common/cache/Cache.html) methods related to automatic cache loading have been split out into the [LoadingCache](http://google.github.io/guava/releases/11.0.2/api/docs/com/google/common/cache/LoadingCache.html) interface. [CacheBuilder.build(CacheLoader)](http://google.github.io/guava/releases/11.0.2/api/docs/com/google/common/cache/CacheBuilder.html#build(com.google.common.cache.CacheLoader)) now returns a LoadingCache, and [CacheBuilder.build()](http://google.github.io/guava/releases/11.0.2/api/docs/com/google/common/cache/CacheBuilder.html#build()) was introduced, which returns a Cache.
 
 When upgrading to version 11.0.2, all Cache references should be changed to LoadingCache.
 
@@ -49,41 +49,41 @@ When upgrading to version 11.0.2, all Cache references should be changed to Load
 
 ### New packages
 
-  * [common.hash](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/javadoc/com/google/common/hash/package-summary.html)
-  * [common.math](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/javadoc/com/google/common/math/package-summary.html)
+  * [common.hash](http://google.github.io/guava/releases/11.0.2/api/docs/com/google/common/hash/package-summary.html)
+  * [common.math](http://google.github.io/guava/releases/11.0.2/api/docs/com/google/common/math/package-summary.html)
 
 ### New classes
 
 common.cache
 
-  * [LoadingCache](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/javadoc/com/google/common/cache/LoadingCache.html)
-  * [AbstractLoadingCache](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/javadoc/com/google/common/cache/AbstractLoadingCache.html)
-  * [ForwardingLoadingCache](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/javadoc/com/google/common/cache/ForwardingLoadingCache.html)
-  * [Weigher](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/javadoc/com/google/common/cache/Weigher.html)
+  * [LoadingCache](http://google.github.io/guava/releases/11.0.2/api/docs/com/google/common/cache/LoadingCache.html)
+  * [AbstractLoadingCache](http://google.github.io/guava/releases/11.0.2/api/docs/com/google/common/cache/AbstractLoadingCache.html)
+  * [ForwardingLoadingCache](http://google.github.io/guava/releases/11.0.2/api/docs/com/google/common/cache/ForwardingLoadingCache.html)
+  * [Weigher](http://google.github.io/guava/releases/11.0.2/api/docs/com/google/common/cache/Weigher.html)
 
 common.collect
 
-  * [ImmutableTable](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/javadoc/com/google/common/collect/ImmutableTable.html)
-  * [Queues](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/javadoc/com/google/common/collect/Queues.html)
-  * [SortedMultiset](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/javadoc/com/google/common/collect/SortedMultiset.html)
+  * [ImmutableTable](http://google.github.io/guava/releases/11.0.2/api/docs/com/google/common/collect/ImmutableTable.html)
+  * [Queues](http://google.github.io/guava/releases/11.0.2/api/docs/com/google/common/collect/Queues.html)
+  * [SortedMultiset](http://google.github.io/guava/releases/11.0.2/api/docs/com/google/common/collect/SortedMultiset.html)
 
 common.net
 
-  * [HttpHeaders](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/javadoc/com/google/common/net/HttpHeaders.html)
+  * [HttpHeaders](http://google.github.io/guava/releases/11.0.2/api/docs/com/google/common/net/HttpHeaders.html)
 
 common.primitives
 
-  * [UnsignedInteger](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/javadoc/com/google/common/primitives/UnsignedInteger.html)
-  * [UnsignedInts](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/javadoc/com/google/common/primitives/UnsignedInts.html)
-  * [UnsignedLong](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/javadoc/com/google/common/primitives/UnsignedLong.html)
+  * [UnsignedInteger](http://google.github.io/guava/releases/11.0.2/api/docs/com/google/common/primitives/UnsignedInteger.html)
+  * [UnsignedInts](http://google.github.io/guava/releases/11.0.2/api/docs/com/google/common/primitives/UnsignedInts.html)
+  * [UnsignedLong](http://google.github.io/guava/releases/11.0.2/api/docs/com/google/common/primitives/UnsignedLong.html)
 
 common.util.concurrent
 
-  * [AbstractScheduledService](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/javadoc/com/google/common/util/concurrent/AbstractScheduledService.html)
-  * [AsyncFunction](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/javadoc/com/google/common/util/concurrent/AsyncFunction.html)
-  * [AtomicDouble](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/javadoc/com/google/common/util/concurrent/AtomicDouble.html)
-  * [AtomicDoubleArray](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/javadoc/com/google/common/util/concurrent/AtomicDoubleArray.html)
-  * [AtomicLongMap](http://docs.guava-libraries.googlecode.com/git-history/v11.0.2/javadoc/com/google/common/util/concurrent/AtomicLongMap.html)
+  * [AbstractScheduledService](http://google.github.io/guava/releases/11.0.2/api/docs/com/google/common/util/concurrent/AbstractScheduledService.html)
+  * [AsyncFunction](http://google.github.io/guava/releases/11.0.2/api/docs/com/google/common/util/concurrent/AsyncFunction.html)
+  * [AtomicDouble](http://google.github.io/guava/releases/11.0.2/api/docs/com/google/common/util/concurrent/AtomicDouble.html)
+  * [AtomicDoubleArray](http://google.github.io/guava/releases/11.0.2/api/docs/com/google/common/util/concurrent/AtomicDoubleArray.html)
+  * [AtomicLongMap](http://google.github.io/guava/releases/11.0.2/api/docs/com/google/common/util/concurrent/AtomicLongMap.html)
 
 ### New members
 

@@ -32,21 +32,21 @@ The values a and b used above are called endpoints.  To improve consistency, Gua
   * [a..a); (a..a] : empty, but valid
   * (a..a) : invalid
 
-A range in Guava has the type [Range&lt;C&gt;](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html).  All ranges are _immutable_.
+A range in Guava has the type [Range&lt;C&gt;](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html).  All ranges are _immutable_.
 
 # Building Ranges
-Ranges can be obtained from the static methods on [Range](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html):
+Ranges can be obtained from the static methods on [Range](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html):
 
-| (a..b) | [open(C, C)](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#open(java.lang.Comparable,java.lang.Comparable)) |
+| (a..b) | [open(C, C)](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#open(java.lang.Comparable,java.lang.Comparable)) |
 |:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `[`a..b`]` | [closed(C, C)](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#closed(java.lang.Comparable,java.lang.Comparable)) |
-| `[`a..b) | [closedOpen(C, C)](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#closedOpen(java.lang.Comparable,java.lang.Comparable)) |
-| (a..b`]` | [openClosed(C, C)](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#openClosed(java.lang.Comparable,java.lang.Comparable)) |
-| (a..+∞) | [greaterThan(C)](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#greaterThan(C))                              |
-| `[`a..+∞) | [atLeast(C)](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#atLeast(C))                                      |
-| (-∞..b) | [lessThan(C)](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#lessThan(C))                                    |
-| (-∞..b`]` | [atMost(C)](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#atMost(C))                                        |
-| (-∞..+∞) | [all()](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#all())                                                |
+| `[`a..b`]` | [closed(C, C)](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#closed(java.lang.Comparable,java.lang.Comparable)) |
+| `[`a..b) | [closedOpen(C, C)](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#closedOpen(java.lang.Comparable,java.lang.Comparable)) |
+| (a..b`]` | [openClosed(C, C)](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#openClosed(java.lang.Comparable,java.lang.Comparable)) |
+| (a..+∞) | [greaterThan(C)](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#greaterThan(C))                              |
+| `[`a..+∞) | [atLeast(C)](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#atLeast(C))                                      |
+| (-∞..b) | [lessThan(C)](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#lessThan(C))                                    |
+| (-∞..b`]` | [atMost(C)](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#atMost(C))                                        |
+| (-∞..+∞) | [all()](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#all())                                                |
 
 ```
 Range.closed("left", "right"); // all strings lexographically between "left" and "right" inclusive
@@ -55,12 +55,12 @@ Range.lessThan(4.0); // double values strictly less than 4
 
 Additionally, Range instances can be constructed by passing the bound types explicitly:
 
-| Bounded on both ends | [range(C, BoundType, C, BoundType)](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#range(java.lang.Comparable,com.google.common.collect.BoundType,java.lang.Comparable,com.google.common.collect.BoundType)) |
+| Bounded on both ends | [range(C, BoundType, C, BoundType)](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#range(java.lang.Comparable,com.google.common.collect.BoundType,java.lang.Comparable,com.google.common.collect.BoundType)) |
 |:---------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Unbounded on top ((a..+∞) or `[`a..+∞)) | [downTo(C, BoundType)](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#downTo(java.lang.Comparable,com.google.common.collect.BoundType))                                                                      |
-| Unbounded on bottom ((-∞..b) or (-∞..b]) | [upTo(C, BoundType)](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#upTo(java.lang.Comparable,com.google.common.collect.BoundType))                                                                          |
+| Unbounded on top ((a..+∞) or `[`a..+∞)) | [downTo(C, BoundType)](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#downTo(java.lang.Comparable,com.google.common.collect.BoundType))                                                                      |
+| Unbounded on bottom ((-∞..b) or (-∞..b]) | [upTo(C, BoundType)](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#upTo(java.lang.Comparable,com.google.common.collect.BoundType))                                                                          |
 
-Here, [BoundType](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/BoundType.html) is an enum containing the values `CLOSED` and `OPEN`.
+Here, [BoundType](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/BoundType.html) is an enum containing the values `CLOSED` and `OPEN`.
 
 ```
 Range.downTo(4, boundType); // allows you to decide whether or not you want to include 4
@@ -68,7 +68,7 @@ Range.range(1, CLOSED, 4, OPEN); // another way of writing Range.closedOpen(1, 4
 ```
 
 # Operations
-The fundamental operation of a `Range` is its [contains(C)](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#contains(C)) methods, which behaves exactly as you might expect.  Additionally, a `Range` may be used as a `Predicate`, and used in [[functional idioms|FunctionalExplained]].  Any `Range` also supports `containsAll(Iterable<? extends C>)`.
+The fundamental operation of a `Range` is its [contains(C)](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#contains(C)) methods, which behaves exactly as you might expect.  Additionally, a `Range` may be used as a `Predicate`, and used in [[functional idioms|FunctionalExplained]].  Any `Range` also supports `containsAll(Iterable<? extends C>)`.
 
 ```
 Range.closed(1, 3).contains(2); // returns true
@@ -80,10 +80,10 @@ Range.closed(1, 4).containsAll(Ints.asList(1, 2, 3)); // returns true
 ## Query Operations
 
 To look at the endpoints of a range, `Range` exposes the following methods:
-  * [hasLowerBound()](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#hasLowerBound()) and [hasUpperBound()](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#hasUpperBound()), which check if the range has the specified endpoints, or goes on "through infinity."
-  * [lowerBoundType()](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#lowerBoundType()) and [upperBoundType()](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#upperBoundType()) return the `BoundType` for the corresponding endpoint, which can be either `CLOSED` or `OPEN`.  If this range does not have the specified endpoint, the method throws an `IllegalStateException`.
-  * [lowerEndpoint()](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#lowerEndpoint()) and [upperEndpoint()](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#upperEndpoint()) return the endpoints on the specified end, or throw an `IllegalStateException` if the range does not have the specified endpoint.
-  * [isEmpty()](http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Range.html#isEmpty()) tests if the range is empty, that is, it has the form `[`a,a) or (a,a`]`.
+  * [hasLowerBound()](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#hasLowerBound()) and [hasUpperBound()](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#hasUpperBound()), which check if the range has the specified endpoints, or goes on "through infinity."
+  * [lowerBoundType()](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#lowerBoundType()) and [upperBoundType()](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#upperBoundType()) return the `BoundType` for the corresponding endpoint, which can be either `CLOSED` or `OPEN`.  If this range does not have the specified endpoint, the method throws an `IllegalStateException`.
+  * [lowerEndpoint()](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#lowerEndpoint()) and [upperEndpoint()](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#upperEndpoint()) return the endpoints on the specified end, or throw an `IllegalStateException` if the range does not have the specified endpoint.
+  * [isEmpty()](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#isEmpty()) tests if the range is empty, that is, it has the form `[`a,a) or (a,a`]`.
 
 ```
 Range.closedOpen(4, 4).isEmpty(); // returns true
@@ -99,7 +99,7 @@ Range.open(3, 10).upperBoundType(); // returns OPEN
 
 ## Interval Operations
 ### `encloses`
-The most basic relation on ranges is <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#encloses(com.google.common.collect.Range)'><code>encloses(Range)</code></a>, which is true if the bounds of the inner range do not extend outside the bounds of the outer range.  This is solely dependent on comparisons between the endpoints!
+The most basic relation on ranges is <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#encloses(com.google.common.collect.Range)'><code>encloses(Range)</code></a>, which is true if the bounds of the inner range do not extend outside the bounds of the outer range.  This is solely dependent on comparisons between the endpoints!
 
   * [3..6] encloses [4..5]
   * (3..6) encloses (3..6)
@@ -113,7 +113,7 @@ The most basic relation on ranges is <a href='http://docs.guava-libraries.google
 Given this, `Range` provides the following operations:
 
 ### `isConnected`
-<a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Range.html#isConnected(com.google.common.collect.Range)'><code>Range.isConnected(Range)</code></a>, which tests if these ranges are _connected_.  Specifically, `isConnected` tests if there is some range enclosed by both of these ranges, but this is equivalent to the mathematical definition that the union of the ranges must form a connected set (except in the special case of empty ranges).
+<a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#isConnected(com.google.common.collect.Range)'><code>Range.isConnected(Range)</code></a>, which tests if these ranges are _connected_.  Specifically, `isConnected` tests if there is some range enclosed by both of these ranges, but this is equivalent to the mathematical definition that the union of the ranges must form a connected set (except in the special case of empty ranges).
 
 `isConnected` is a [[reflexive|GuavaTermsExplained#reflexive]], [[symmetric|GuavaTermsExplained#symmetric]] [[relation|GuavaTermsExplained#relation]].
 
@@ -126,7 +126,7 @@ Range.closed(1, 5).isConnected(Range.closed(6, 10)); // returns false
 ```
 
 ### `intersection`
-<a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#intersection(com.google.common.collect.Range)'><code>Range.intersection(Range)</code></a> returns the maximal range enclosed by both this range and other (which exists iff these ranges are connected), or if no such range exists, throws an `IllegalArgumentException`.
+<a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#intersection(com.google.common.collect.Range)'><code>Range.intersection(Range)</code></a> returns the maximal range enclosed by both this range and other (which exists iff these ranges are connected), or if no such range exists, throws an `IllegalArgumentException`.
 
 `intersection` is a [[commutative|GuavaTermsExplained#commutative]], [[associative|GuavaTermsExplained#associative]] [[operation|GuavaTermsExplained#binary-operation]].
 
@@ -139,7 +139,7 @@ Range.closed(1, 5).intersection(Range.closed(6, 10)); // throws IAE
 ```
 
 ### `span`
-<a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#span(com.google.common.collect.Range)'><code>Range.span(Range)</code></a> returns the minimal range that encloses both this range and other.  If the ranges are both connected, this is their union.
+<a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#span(com.google.common.collect.Range)'><code>Range.span(Range)</code></a> returns the minimal range that encloses both this range and other.  If the ranges are both connected, this is their union.
 
 `span` is a [[commutative|GuavaTermsExplained#commutative]], [[associative|GuavaTermsExplained#associative]], and [[closed|GuavaTermsExplained#closed]] [[operation|GuavaTermsExplained#binary-operation]].
 
@@ -154,18 +154,18 @@ Range.closed(1, 5).span(Range.closed(6, 10)); // returns [1, 10]
 # Discrete Domains
 Some types, but not all Comparable types, are _discrete_, meaning that ranges bounded on both sides can be enumerated.
 
-In Guava, a [DiscreteDomain&lt;C&gt;](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/DiscreteDomain.html) implements discrete operations for type `C`.  A discrete domain always represents the entire set of values of its type; it cannot represent partial domains such as "prime integers", "strings of length 5," or "timestamps at midnight."
+In Guava, a [DiscreteDomain&lt;C&gt;](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/DiscreteDomain.html) implements discrete operations for type `C`.  A discrete domain always represents the entire set of values of its type; it cannot represent partial domains such as "prime integers", "strings of length 5," or "timestamps at midnight."
 
-The [DiscreteDomain](http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/DiscreteDomain.html) class provides `DiscreteDomain` instances:
+The [DiscreteDomain](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/DiscreteDomain.html) class provides `DiscreteDomain` instances:
 
 | Type | DiscreteDomain |
 |:-----|:---------------|
-| `Integer` | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/DiscreteDomain.html#integers()'><code>integers()</code></a> |
-| `Long` | <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/DiscreteDomain.html#longs()'><code>longs()</code></a> |
+| `Integer` | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/DiscreteDomain.html#integers()'><code>integers()</code></a> |
+| `Long` | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/DiscreteDomain.html#longs()'><code>longs()</code></a> |
 
 Once you have a `DiscreteDomain`, you can use the following `Range` operations:
-  * <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/ContiguousSet.html#create(com.google.common.collect.Range, com.google.common.collect.DiscreteDomain)'><code>ContiguousSet.create(range, domain)</code></a>: view a `Range<C>` as an `ImmutableSortedSet<C>`, with a few extra operations thrown in.  (Does not work for unbounded ranges, unless the type itself is bounded.)
-  * <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/Range.html#canonical(com.google.common.collect.DiscreteDomain)'><code>canonical(domain)</code></a>: put ranges in a "canonical form."  If `ContiguousSet.create(a, domain).equals(ContiguousSet.create(b, domain))` and `!a.isEmpty()`, then `a.canonical(domain).equals(b.canonical(domain))`.  (This does _not_, however, imply `a.equals(b)`.)
+  * <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ContiguousSet.html#create(com.google.common.collect.Range, com.google.common.collect.DiscreteDomain)'><code>ContiguousSet.create(range, domain)</code></a>: view a `Range<C>` as an `ImmutableSortedSet<C>`, with a few extra operations thrown in.  (Does not work for unbounded ranges, unless the type itself is bounded.)
+  * <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Range.html#canonical(com.google.common.collect.DiscreteDomain)'><code>canonical(domain)</code></a>: put ranges in a "canonical form."  If `ContiguousSet.create(a, domain).equals(ContiguousSet.create(b, domain))` and `!a.isEmpty()`, then `a.canonical(domain).equals(b.canonical(domain))`.  (This does _not_, however, imply `a.equals(b)`.)
 
 ```
 ImmutableSortedSet<Integer> set = ContiguousSet.create(Range.open(1, 5), DiscreteDomain.integers());

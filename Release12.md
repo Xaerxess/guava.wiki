@@ -2,7 +2,7 @@
 
 Release 12.0 was released on April 30, 2012. Release 12.0.1 was released on July 10, 2012. (See ReleaseHistory.)
 
-[Full API Documentation](http://docs.guava-libraries.googlecode.com/git-history/v12.0/javadoc/index.html)
+[Full API Documentation](http://google.github.io/guava/releases/12.0/api/docs/)
 
 ## Using Guava in your project
 
@@ -28,7 +28,7 @@ Resolved a major [performance regression](http://code.google.com/p/guava-librari
 
 ## API Changes
 
-[Full JDiff Report](http://docs.guava-libraries.googlecode.com/git-history/v12.0/jdiff/changes.html) of changes since release 11.0.2
+[Full JDiff Report](http://google.github.io/guava/releases/12.0/api/diffs/) of changes since release 11.0.2
 
 To build a combined report of the API changes between release 12.0 and any older release, check out our docs tree and run `jdiff/jdiff.sh` with the previous release number as argument (example: `jdiff.sh 5.0`).
 

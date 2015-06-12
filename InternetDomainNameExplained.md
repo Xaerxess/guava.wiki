@@ -1,6 +1,6 @@
 # Introduction
 
-[InternetDomainName](http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/net/InternetDomainName.html) is a useful tool for parsing and manipulating domain names. It can be used as a validator, a component extractor, and as a value type for passing around domain names in a type-safe way.
+[InternetDomainName](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/net/InternetDomainName.html) is a useful tool for parsing and manipulating domain names. It can be used as a validator, a component extractor, and as a value type for passing around domain names in a type-safe way.
 
 However, there are some aspects of `InternetDomainName` behavior which may be surprising, and which can lead to bugs in calling code. This document addresses these concerns.
 

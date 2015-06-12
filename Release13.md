@@ -6,7 +6,7 @@ Release 13.0.1 was released on August 28, 2012.
 
 (See ReleaseHistory.)
 
-[Full API Documentation](http://docs.guava-libraries.googlecode.com/git-history/v13.0.1/javadoc/index.html)
+[Full API Documentation](http://google.github.io/guava/releases/13.0.1/api/docs/)
 
 ## Using Guava in your project
 
@@ -33,7 +33,7 @@ If you don't use managed dependencies, you can also just manually download JARs 
 
 ## API Changes
 
-[Full JDiff Report](http://docs.guava-libraries.googlecode.com/git-history/v13.0/jdiff/changes.html) of changes since release 12.0
+[Full JDiff Report](http://google.github.io/guava/releases/13.0/api/diffs/) of changes since release 12.0
 
 To build a combined report of the API changes between release 13.0 and any older release, check out our docs tree and run `jdiff/jdiff.sh` with the previous release number as argument (example: `jdiff.sh 5.0`).
 

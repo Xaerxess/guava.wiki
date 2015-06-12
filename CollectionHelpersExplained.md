@@ -39,26 +39,26 @@ Interfaces that provide special views sometimes provide `Standard` implementatio
 
 | Interface | Forwarding Decorator |
 |:----------|:---------------------|
-| `Collection` | <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/ForwardingCollection.html'><code>ForwardingCollection</code></a> |
-| `List`    | <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/ForwardingList.html'><code>ForwardingList</code></a> |
-| `Set`     | <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/ForwardingSet.html'><code>ForwardingSet</code></a> |
-| `SortedSet` | <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/ForwardingSortedSet.html'><code>ForwardingSortedSet</code></a> |
-| `Map`     | <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/ForwardingMap.html'><code>ForwardingMap</code></a> |
-| `SortedMap` | <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/ForwardingSortedMap.html'><code>ForwardingSortedMap</code></a> |
-| `ConcurrentMap` | <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/ForwardingConcurrentMap.html'><code>ForwardingConcurrentMap</code></a> |
-| `Map.Entry` | <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/ForwardingMapEntry.html'><code>ForwardingMapEntry</code></a> |
-| `Queue`   | <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/ForwardingQueue.html'><code>ForwardingQueue</code></a> |
-| `Iterator` | <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/ForwardingIterator.html'><code>ForwardingIterator</code></a> |
-| `ListIterator` | <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/ForwardingListIterator.html'><code>ForwardingListIterator</code></a> |
-| `Multiset` | <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/ForwardingMultiset.html'><code>ForwardingMultiset</code></a> |
-| `Multimap` | <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/ForwardingMultimap.html'><code>ForwardingMultimap</code></a> |
-| `ListMultimap` | <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/ForwardingListMultimap.html'><code>ForwardingListMultimap</code></a> |
-| `SetMultimap` | <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/collect/ForwardingSetMultimap.html'><code>ForwardingSetMultimap</code></a> |
+| `Collection` | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ForwardingCollection.html'><code>ForwardingCollection</code></a> |
+| `List`    | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ForwardingList.html'><code>ForwardingList</code></a> |
+| `Set`     | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ForwardingSet.html'><code>ForwardingSet</code></a> |
+| `SortedSet` | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ForwardingSortedSet.html'><code>ForwardingSortedSet</code></a> |
+| `Map`     | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ForwardingMap.html'><code>ForwardingMap</code></a> |
+| `SortedMap` | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ForwardingSortedMap.html'><code>ForwardingSortedMap</code></a> |
+| `ConcurrentMap` | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ForwardingConcurrentMap.html'><code>ForwardingConcurrentMap</code></a> |
+| `Map.Entry` | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ForwardingMapEntry.html'><code>ForwardingMapEntry</code></a> |
+| `Queue`   | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ForwardingQueue.html'><code>ForwardingQueue</code></a> |
+| `Iterator` | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ForwardingIterator.html'><code>ForwardingIterator</code></a> |
+| `ListIterator` | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ForwardingListIterator.html'><code>ForwardingListIterator</code></a> |
+| `Multiset` | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ForwardingMultiset.html'><code>ForwardingMultiset</code></a> |
+| `Multimap` | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ForwardingMultimap.html'><code>ForwardingMultimap</code></a> |
+| `ListMultimap` | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ForwardingListMultimap.html'><code>ForwardingListMultimap</code></a> |
+| `SetMultimap` | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ForwardingSetMultimap.html'><code>ForwardingSetMultimap</code></a> |
 
 # PeekingIterator
 Sometimes, the normal `Iterator` interface isn't enough.
 
-`Iterators` supports the method <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/Iterators.html#peekingIterator(java.util.Iterator)'><code>Iterators.peekingIterator(Iterator)</code></a>, which wraps an `Iterator` and returns a <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/PeekingIterator.html'><code>PeekingIterator</code></a>, a subtype of `Iterator` that lets you <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/PeekingIterator.html#peek()'><code>peek()</code></a> at the element that will be returned by the next call to `next()`.
+`Iterators` supports the method <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Iterators.html#peekingIterator(java.util.Iterator)'><code>Iterators.peekingIterator(Iterator)</code></a>, which wraps an `Iterator` and returns a <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/PeekingIterator.html'><code>PeekingIterator</code></a>, a subtype of `Iterator` that lets you <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/PeekingIterator.html#peek()'><code>peek()</code></a> at the element that will be returned by the next call to `next()`.
 
 _Note:_ the `PeekingIterator` returned by `Iterators.peekingIterator` does not support `remove()` calls after a `peek()`.
 
@@ -79,7 +79,7 @@ while (iter.hasNext()) {
 The traditional way to do this involves keeping track of the previous element, and falling back under certain conditions, but that's a tricky and bug-prone business.  `PeekingIterator` is comparatively straightforward to understand and use.
 
 # AbstractIterator
-Implementing your own `Iterator`?  <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/AbstractIterator.html'><code>AbstractIterator</code></a> can make your life easier.
+Implementing your own `Iterator`?  <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/AbstractIterator.html'><code>AbstractIterator</code></a> can make your life easier.
 
 It's easiest to explain with an example.  Let's say we wanted to wrap an iterator so as to skip null values.
 
@@ -99,12 +99,12 @@ public static Iterator<String> skipNulls(final Iterator<String> in) {
 }
 ```
 
-You implement one method, <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/AbstractIterator.html#computeNext()'><code>computeNext()</code></a>, that just computes the next value.  When the sequence is done, just return `endOfData()` to mark the end of the iteration.
+You implement one method, <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/AbstractIterator.html#computeNext()'><code>computeNext()</code></a>, that just computes the next value.  When the sequence is done, just return `endOfData()` to mark the end of the iteration.
 
 _Note:_ `AbstractIterator` extends `UnmodifiableIterator`, which forbids the implementation of `remove()`.  If you need an iterator that supports `remove()`, you should not extend `AbstractIterator`.
 
 ## AbstractSequentialIterator
-Some iterators are more easily expressed in other ways.  <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/AbstractSequentialIterator.html'><code>AbstractSequentialIterator</code></a> provides another way of expressing an iteration.
+Some iterators are more easily expressed in other ways.  <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/AbstractSequentialIterator.html'><code>AbstractSequentialIterator</code></a> provides another way of expressing an iteration.
 
 ```
 
@@ -115,6 +115,6 @@ Some iterators are more easily expressed in other ways.  <a href='http://docs.gu
    };
 ```
 
-Here, we implement the method <a href='http://docs.guava-libraries.googlecode.com/git-history/release/javadoc/com/google/common/collect/AbstractSequentialIterator.html#computeNext(T)'><code>computeNext(T)</code></a>, which accepts the previous value as an argument.
+Here, we implement the method <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/AbstractSequentialIterator.html#computeNext(T)'><code>computeNext(T)</code></a>, which accepts the previous value as an argument.
 
 Note that you must additionally pass an initial value, or `null` if the iterator should end immediately.  Note that `computeNext` assumes that a `null` value implies the end of iteration -- `AbstractSequentialIterator` cannot be used to implement an iterator which may return `null`.

@@ -11,7 +11,7 @@ System.out.println(stringList.getClass().isAssignableFrom(intList.getClass()));
   // returns true, even though ArrayList<String> is not assignable from ArrayList<Integer>
 ```
 
-**Guava provides**<a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/reflect/TypeToken.html'><code>TypeToken</code></a>, which uses reflection-based tricks to allow you to manipulate and query generic types, even at runtime.**Think of a `TypeToken` as a way of creating, manipulating, and querying `Type` (and, implicitly `Class`) objects in a way that respects generics.**
+**Guava provides**<a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/reflect/TypeToken.html'><code>TypeToken</code></a>, which uses reflection-based tricks to allow you to manipulate and query generic types, even at runtime.**Think of a `TypeToken` as a way of creating, manipulating, and querying `Type` (and, implicitly `Class`) objects in a way that respects generics.**
 
 Note to Guice users: `TypeToken` is similar to <a href='http://code.google.com/p/google-guice/'>Guice</a>'s <a href='http://google-guice.googlecode.com/git/javadoc/com/google/inject/TypeLiteral.html'><code>TypeLiteral</code></a> class, but with one important difference: it supports non-reified types such as `T`, `List<T>` or even `List<? extends Number>`; while `TypeLiteral` does not. `TypeToken` is also serializable and offers numerous additional utility methods.
 
@@ -123,7 +123,7 @@ TypeToken<?> entrySetToken = mapToken.resolveType(Map.class.getMethod("entrySet"
 
 # `Invokable`
 
-Guava <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/reflect/Invokable.html'><code>Invokable</code></a> is a fluent wrapper of java.lang.reflect.Method and java.lang.reflect.Constructor. It simplifies common reflective code using either. Some usage examples follow:
+Guava <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/reflect/Invokable.html'><code>Invokable</code></a> is a fluent wrapper of java.lang.reflect.Method and java.lang.reflect.Constructor. It simplifies common reflective code using either. Some usage examples follow:
 
 ### `Is the method public?`
 
@@ -204,7 +204,7 @@ invokable.getReturnType(); // String.class
 
 ### `newProxy()`
 
-Utility method <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/reflect/Reflection.html#newProxy(java.lang.Class, java.lang.reflect.InvocationHandler)'><code>Reflection.newProxy(Class, InvocationHandler)</code></a> is a type safer and more convenient API to create Java dynamic proxies when only a single interface type is to be proxied.
+Utility method <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/reflect/Reflection.html#newProxy(java.lang.Class, java.lang.reflect.InvocationHandler)'><code>Reflection.newProxy(Class, InvocationHandler)</code></a> is a type safer and more convenient API to create Java dynamic proxies when only a single interface type is to be proxied.
 
 JDK:
 ```
@@ -225,15 +225,15 @@ Sometimes you may want your dynamic proxy to support equals(), hashCode() and to
   * A proxy instance is equal to another proxy instance if they are for the same interface types and have equal invocation handlers.
   * A proxy's toString() delegates to the invocation handler's toString() for easier customization.
 
-<a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/reflect/AbstractInvocationHandler.html'><code>AbstractInvocationHandler</code></a> implements this logic.
+<a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/reflect/AbstractInvocationHandler.html'><code>AbstractInvocationHandler</code></a> implements this logic.
 
-In addition, `AbstractInvocationHandler` ensures that the argument array passed to <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/reflect/AbstractInvocationHandler.html#handleInvocation(java.lang.Object, java.lang.reflect.Method, java.lang.Object[])'><code>handleInvocation(Object, Method, Object[])</code></a> is never null, thus less chance of `NullPointerException`.
+In addition, `AbstractInvocationHandler` ensures that the argument array passed to <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/reflect/AbstractInvocationHandler.html#handleInvocation(java.lang.Object, java.lang.reflect.Method, java.lang.Object[])'><code>handleInvocation(Object, Method, Object[])</code></a> is never null, thus less chance of `NullPointerException`.
 
 # `ClassPath`
 
 Strictly speaking, Java has no platform-independent way to browse through classes or class path resources. It is however sometimes desirable to be able to go through all classes under a certain package or project, for example, to check that certain project convention or constraint is being followed.
 
-<a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/reflect/ClassPath.html'><code>ClassPath</code></a> is a utility that offers best-effort class path scanning. Usage is simple:
+<a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/reflect/ClassPath.html'><code>ClassPath</code></a> is a utility that offers best-effort class path scanning. Usage is simple:
 
 ```
 ClassPath classpath = ClassPath.from(classloader); // scans the class path used by classloader
@@ -242,11 +242,11 @@ for (ClassPath.ClassInfo classInfo : classpath.getTopLevelClasses("com.mycomp.my
 }
 ```
 
-In the above example, <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/reflect/ClassPath.ClassInfo.html'><code>ClassInfo</code></a> is a handle to the class to be loaded. It allows programmers to check the class name or package name and only load the class until necessary.
+In the above example, <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/reflect/ClassPath.ClassInfo.html'><code>ClassInfo</code></a> is a handle to the class to be loaded. It allows programmers to check the class name or package name and only load the class until necessary.
 
 It's worth noting that `ClassPath` is a best-effort utility. It only scans classes in jar files or under a file system directory. Neither can it scan classes managed by custom class loaders that aren't URLClassLoader. So **don't use it for mission critical production tasks**.
 
 # Class Loading
-The utility method <a href='http://docs.guava-libraries.googlecode.com/git/javadoc/com/google/common/reflect/Reflection.html#initialize(java.lang.Class...)'><code>Reflection.initialize(Class...)</code></a> ensures that the specified classes are initialized -- for example, any static initialization is performed.
+The utility method <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/reflect/Reflection.html#initialize(java.lang.Class...)'><code>Reflection.initialize(Class...)</code></a> ensures that the specified classes are initialized -- for example, any static initialization is performed.
 
 The use of this method is a code smell, because static state hurts system maintainability and testability. In cases when you have no choice while inter-operating with a legacy framework, this method helps to keep the code less ugly.

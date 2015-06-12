@@ -10,13 +10,13 @@ Much of Guava is compatible with Google Web Toolkit (GWT), though we do not curr
 
 # Basics
 
-<a href='https://code.google.com/p/guava-libraries/source/browse/README'>Our README file</a> covers the basics: The only features we'll ever remove are `@Deprecated` and, occasionally, <a href='http://guava-libraries.googlecode.com/svn/trunk/javadoc/com/google/common/annotations/class-use/Beta.html'><code>@Beta</code> methods and classes</a>.
+<a href='https://github.com/google/guava/blob/master/README.md'>Our README file</a> covers the basics: The only features we'll ever remove are `@Deprecated` and, occasionally, <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/annotations/class-use/Beta.html'><code>@Beta</code> methods and classes</a>.
 
 # "Source-compatible since Guava release xx"
 
 Sometimes we will add a more specific overload of an existing method.  Code compiled against the old version of Guava will still run against the new version of Guava.  Additionally, any code that compiles against the new version of Guava will also compile against the old version of Guava.  However, code compiled against the new version of Guava might not _run_ against the old version because it may compile against the new overload.
 
-An example of this is <a href='http://guava-libraries.googlecode.com/svn/trunk/javadoc/com/google/common/base/Objects.html#toStringHelper%28java.lang.Class%29'><code>Objects.toStringHelper</code></a>, which originally accepted an Object but which now has `String` and `Class` overloads, as well.  `Object.toStringHelper(anything)` compiles under any version of Guava, but if the static type of `anything` is `String` or `Class`, a compile against a recent Guava version will select a new overload.
+An example of this is <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/Objects.html#toStringHelper%28java.lang.Class%29'><code>Objects.toStringHelper</code></a>, which originally accepted an Object but which now has `String` and `Class` overloads, as well.  `Object.toStringHelper(anything)` compiles under any version of Guava, but if the static type of `anything` is `String` or `Class`, a compile against a recent Guava version will select a new overload.
 
 # "Mostly source-compatible since Guava release xx"
 

@@ -4,7 +4,7 @@
   * 18.0-rc2 was released on August 18, 2014.
   * 18.0-rc1 was released on August 5, 2014.
 
-(See ReleaseHistory.)
+(See [[ReleaseHistory]].)
 
 [Full API Documentation](http://google.github.io/guava/releases/18.0/api/docs/)
 
@@ -19,7 +19,7 @@
 | **Javadoc** | [guava-18.0-javadoc.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava/18.0/guava-18.0-javadoc.jar) | [guava-gwt-18.0-javadoc.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-gwt/18.0/guava-gwt-18.0-javadoc.jar) |
 | **Sources** | [guava-18.0-sources.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava/18.0/guava-18.0-sources.jar) | [guava-gwt-18.0-sources.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-gwt/18.0/guava-gwt-18.0-sources.jar) |
 
-See UseGuavaInYourBuild for help integrating Guava into your build environment.
+See [[UseGuavaInYourBuild]] for help integrating Guava into your build environment.
 
 ## Issues resolved
 

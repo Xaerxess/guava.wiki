@@ -4,7 +4,7 @@
   * Release 16.0 was released on January 17, 2014.
   * Release 16.0-rc1 was released on December 19, 2013.
 
-(See ReleaseHistory.)
+(See [[ReleaseHistory]].)
 
 [Full API Documentation](http://google.github.io/guava/releases/16.0.1/api/docs/)
 
@@ -12,7 +12,7 @@
 
 This release is identified in the Maven Central repository as [com.google.guava:guava:16.0.1](http://search.maven.org/#artifactdetails%7Ccom.google.guava%7Cguava%7C16.0.1%7Cbundle) and [com.google.guava:guava-gwt:16.0.1](http://search.maven.org/#artifactdetails%7Ccom.google.guava%7Cguava-gwt%7C16.0.1%7Cbundle)
 
-See UseGuavaInYourBuild for help integrating Guava into your build environment.
+See [[UseGuavaInYourBuild]] for help integrating Guava into your build environment.
 
 If you don't use managed dependencies, you can also just manually download JARs of the classes, sources and documentation from:
 

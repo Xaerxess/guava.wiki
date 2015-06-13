@@ -4,20 +4,20 @@
   * Release 17.0-rc2 was released on April 10, 2014.
   * Release 17.0-rc1 was released on April 8, 2014.
 
-(See ReleaseHistory.)
+(See [[ReleaseHistory]].)
 
 [Full API Documentation](http://google.github.io/guava/releases/17.0/api/docs/)
 
 ## Using Guava in your project
 
-| | **Guava** | **Guava (GWT)** | **Guava (JDK5 Backport)** |
-|:|:----------|:----------------|:--------------------------|
+|    | **Guava** | **Guava (GWT)** | **Guava (JDK5 Backport)** |
+|:---|:----------|:----------------|:--------------------------|
 | **Maven Identifier** | [com.google.guava:guava:17.0](http://search.maven.org/#artifactdetails%7Ccom.google.guava%7Cguava%7C17.0%7Cbundle) | [com.google.guava:guava-gwt:17.0](http://search.maven.org/#artifactdetails%7Ccom.google.guava%7Cguava-gwt%7C17.0%7Cbundle) | [com.google.guava:guava-jdk5:17.0](http://search.maven.org/#artifactdetails%7Ccom.google.guava%7Cguava-jdk5%7C17.0%7Cbundle) |
 | **Jar** | [guava-17.0.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava/17.0/guava-17.0.jar) | [guava-gwt-17.0.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-gwt/17.0/guava-gwt-17.0.jar) | [guava-jdk5-17.0.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-jdk5/17.0/guava-jdk5-17.0.jar) |
 | **Javadoc** | [guava-17.0-javadoc.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava/17.0/guava-17.0-javadoc.jar) | [guava-gwt-17.0-javadoc.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-gwt/17.0/guava-gwt-17.0-javadoc.jar) | [guava-jdk5-17.0-javadoc.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-jdk5/17.0/guava-jdk5-17.0-javadoc.jar) |
 | **Sources** | [guava-17.0-sources.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava/17.0/guava-17.0-sources.jar) | [guava-gwt-17.0-sources.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-gwt/17.0/guava-gwt-17.0-sources.jar) | [guava-jdk5-17.0-sources.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-jdk5/17.0/guava-jdk5-17.0-sources.jar) |
 
-See UseGuavaInYourBuild for help integrating Guava into your build environment.
+See [[UseGuavaInYourBuild]] for help integrating Guava into your build environment.
 
 ## Issues resolved
 

@@ -12,8 +12,8 @@
 
 **Note:** As of Guava 18, we will no longer be releasing JDK5 backports.
 
-| | **Guava** | **Guava (GWT)** |
-|:|:----------|:----------------|
+|     | **Guava** | **Guava (GWT)** |
+|:----|:----------|:----------------|
 | **Maven Identifier** | [com.google.guava:guava:18.0](http://search.maven.org/#artifactdetails%7Ccom.google.guava%7Cguava%7C18.0%7Cbundle) | [com.google.guava:guava-gwt:18.0](http://search.maven.org/#artifactdetails%7Ccom.google.guava%7Cguava-gwt%7C18.0%7Cbundle) |
 | **Jar** | [guava-18.0.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava/18.0/guava-18.0.jar) | [guava-gwt-18.0.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-gwt/18.0/guava-gwt-18.0.jar) |
 | **Javadoc** | [guava-18.0-javadoc.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava/18.0/guava-18.0-javadoc.jar) | [guava-gwt-18.0-javadoc.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-gwt/18.0/guava-gwt-18.0-javadoc.jar) |

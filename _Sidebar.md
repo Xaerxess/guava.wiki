@@ -87,6 +87,7 @@
     * [[Dynamic Proxies|ReflectionExplained#dynamic-proxies]]
     * [[ClassPath|ReflectionExplained#classpath]]
   * [[Releases|ReleaseHistory]]
+    * [[Release 19|Release19]]
     * [[Release 18|Release18]]
     * [[Release 17|Release17]]
     * [[Release 16|Release16]]

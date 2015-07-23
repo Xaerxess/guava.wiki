@@ -52,14 +52,14 @@ Added factory and builder methods for various `ImmutableMap`s and `ImmutableMult
   * Added `Lists.cartesianProduct(List...)` and `Lists.cartesianProduct(List<List>>)`
   * Added `Maps.newLinkedHashMapWithExpectedSize(int)`
   * Re-added `Multisets.removeOccurrences(Multiset, Multiset)` which was (binary incompatibly) missing in 18.0 because it was replaced with `Multisets.removeOccurences(Multiset, Iterable)`
-  * Deprecated `MapConstraint` and `MapConstraints`
-  * Deprecated `Sets.newSetFromMap(Map)` - Java 6 provides `Collections.newSetFromMap(Map)`
-  * Removed `MapMaker.softValues()`
+  * **Deprecated** `MapConstraint` and `MapConstraints`
+  * **Deprecated** `Sets.newSetFromMap(Map)` - Java 6 provides `Collections.newSetFromMap(Map)`
+  * **Removed** `MapMaker.softValues()`
 
 #### common.eventbus
 
   * Added `EventBus.identifier()`
-  * Removed protected method `AsyncEventBus.dispatchQueuedEvents()` (made package-private)
+  * **Removed** protected method `AsyncEventBus.dispatchQueuedEvents()` (made package-private)
 
 #### common.hash
 
@@ -81,7 +81,7 @@ Added factory and builder methods for various `ImmutableMap`s and `ImmutableMult
 #### common.reflect
 
   * Added `TypeToken.isSubtypeOf(TypeToken)`, `TypeToken.isSupertypeOf(TypeToken)` and overloads of both that take a `Type`
-  * Deprecated `TypeToken.isAssignableFrom(TypeToken)` and `TypeToken.isAssignableFrom(Type)` - `isSupertypeOf` provides equivalent behavior with a less confusing name
+  * **Deprecated** `TypeToken.isAssignableFrom(TypeToken)` and `TypeToken.isAssignableFrom(Type)` - `isSupertypeOf` provides equivalent behavior with a less confusing name
 
 #### common.util.concurrent
 
@@ -91,6 +91,6 @@ Added factory and builder methods for various `ImmutableMap`s and `ImmutableMult
   * Added `Futures.catching` and `Futures.catchingAsync`
   * Added `Futures.transformAsync`
   * Added `Futures.withTimeout`
-  * Deprecated `FutureFallback` and `Futures.withFallback` methods - these are replaced with `Futures.catching`
-  * Deprecated `Futures.get` methods taking a `Class<X extends Exception>` - these are replaced with `Futures.getChecked`
-  * Deprecated `Futures.transform` methods taking an `AsyncFunction` - these are replaced with `Futures.transformAsync`
+  * **Deprecated** `FutureFallback` and `Futures.withFallback` methods - these are replaced with `Futures.catching`
+  * **Deprecated** `Futures.get` methods taking a `Class<X extends Exception>` - these are replaced with `Futures.getChecked`
+  * **Deprecated** `Futures.transform` methods taking an `AsyncFunction` - these are replaced with `Futures.transformAsync`

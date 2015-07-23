@@ -18,6 +18,7 @@
 | [[Release16|Release16]] | 2014-01-17, 2014-02-03 | [javadoc](http://google.github.io/guava/releases/16.0/api/docs/) | [API changes](http://google.github.io/guava/releases/16.0/api/diffs/) |
 | [[Release17|Release17]] | 2014-04-22 | [javadoc](http://google.github.io/guava/releases/17.0/api/docs/) | [API changes](http://google.github.io/guava/releases/17.0/api/diffs/) |
 | [[Release18|Release18]] | 2014-08-25 | [javadoc](http://google.github.io/guava/releases/18.0/api/docs/) | [API changes](http://google.github.io/guava/releases/18.0/api/diffs/) |
+| [[Release19|Release19]] | 2015-07-23 (rc1) | [javadoc](http://google.github.io/guava/releases/19.0-rc1/api/docs/) | [API changes](http://google.github.io/guava/releases/19.0-rc1/api/diffs/) |
 
 `*` source release only
 

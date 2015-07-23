@@ -1,0 +1,94 @@
+# Guava Release 19.0: Release Notes
+
+  * 19.0-rc1 was released on July 23, 2015.
+
+(See [[ReleaseHistory]].)
+
+[Full API Documentation](http://google.github.io/guava/releases/19.0-rc1/api/docs/)
+
+## Using Guava in your project
+
+|     | **Guava** | **Guava (GWT)** |
+|:----|:----------|:----------------|
+| **Maven Identifier** | [com.google.guava:guava:19.0-rc1](http://search.maven.org/#artifactdetails%7Ccom.google.guava%7Cguava%7C19.0-rc1%7Cbundle) | [com.google.guava:guava-gwt:19.0-rc1](http://search.maven.org/#artifactdetails%7Ccom.google.guava%7Cguava-gwt%7C19.0-rc1%7Cbundle) |
+| **Jar** | [guava-19.0-rc1.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava/18.0/guava-18.0.jar) | [guava-gwt-19.0-rc1.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-gwt/19.0-rc1/guava-gwt-19.0-rc1.jar) |
+| **Javadoc** | [guava-19.0-rc1-javadoc.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava/19.0-rc1/guava-19.0-rc1-javadoc.jar) | [guava-gwt-19.0-rc1-javadoc.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-gwt/19.0-rc1/guava-gwt-19.0-rc1-javadoc.jar) |
+| **Sources** | [guava-19.0-rc1-sources.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava/19.0-rc1/guava-19.0-rc1-sources.jar) | [guava-gwt-19.0-rc1-sources.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-gwt/19.0-rc1/guava-gwt-19.0-rc1-sources.jar) |
+
+See [[UseGuavaInYourBuild]] for help integrating Guava into your build environment.
+
+## Issues resolved
+
+[23 issues](https://github.com/google/guava/issues?q=milestone%3A19.0+is%3Aclosed) are resolved in this release.
+
+## API Changes
+
+[Full JDiff Report](http://google.github.io/guava/releases/19.0-rc1/api/diffs/) of changes since release 18.0.
+
+### Significant API additions and changes
+
+#### common.base
+
+  * `CharMatcher`
+    * Static factory methods equivalent to the `CharMatcher` constants have been added (for example, `CharMatcher.whitespace()`, which is equivalent to `CharMatcher.WHITESPACE`). Eventually, the constants will be deprecated and removed.
+    * This is being done because using constants requires a large number of classes to be initialized when anything from `CharMatcher` is used; switching to static factory methods allows classes to be initialized only as needed for the type of `CharMatcher` actually being used.
+  * `Throwables.lazyStackTrace(Throwable)` - Returns a `List<StackTraceElement>` that may load the stack trace elements lazily. Useful if you want to get only the first N elements of the stack trace efficiently. Also added `lazyStackTraceIsLazy()`, a method that returns whether or not the above method is able to use the special implementation that makes it lazy on the current platform.
+  * `VerifyException` - Added constructor overloads taking a `Throwable` cause.
+
+#### common.cache
+
+This package has graduated from `@Beta`, making it safe to use in library code.
+
+  * Exposed a type (`CacheLoader.UnsupportedLoadingOperationException`) and a factory method (`RemovalNotification.create`) that may be needed for writing a custom cache implementation.
+
+#### common.collect
+
+Added factory and builder methods for various `ImmutableMap`s and `ImmutableMultimap`s that take `Iterable<Map.Entry>`.
+
+  * Added `FluentIterable.toMultiset()`
+  * Added `RangeSet.asDescendingSetOfRanges()` and `RangeMap.asDescendingMapOfRanges()`
+  * Added `Lists.cartesianProduct(List...)` and `Lists.cartesianProduct(List<List>>)`
+  * Added `Maps.newLinkedHashMapWithExpectedSize(int)`
+  * Re-added `Multisets.removeOccurrences(Multiset, Multiset)` which was (binary incompatibly) missing in 18.0 because it was replaced with `Multisets.removeOccurences(Multiset, Iterable)`
+  * Deprecated `MapConstraint` and `MapConstraints`
+  * Deprecated `Sets.newSetFromMap(Map)` - Java 6 provides `Collections.newSetFromMap(Map)`
+  * Removed `MapMaker.softValues()`
+
+#### common.eventbus
+
+  * Added `EventBus.identifier()`
+  * Removed protected method `AsyncEventBus.dispatchQueuedEvents()` (made package-private)
+
+#### common.hash
+
+  * Added `BloomFilter.create` overloads taking a `long` for the `expectedInsertions`
+  * Added `Hashing.sha384()`
+  * Added `Hashing.concatenating(HashFunction, HashFunction, HashFunction...)` and `Hashing.concatenating(Iterable<HashFunction>)`
+
+#### common.io
+
+  * Added `ByteSource.sizeIfKnown()`
+  * Added `CharSource.length()`
+  * Added `CharSource.lengthIfKnown()`
+
+#### common.net
+
+  * Added a couple new constants to `HttpHeaders` and `MediaType`
+  * Updated public suffix list for `InternetDomainName`
+
+#### common.reflect
+
+  * Added `TypeToken.isSubtypeOf(TypeToken)`, `TypeToken.isSupertypeOf(TypeToken)` and overloads of both that take a `Type`
+  * Deprecated `TypeToken.isAssignableFrom(TypeToken)` and `TypeToken.isAssignableFrom(Type)` - `isSupertypeOf` provides equivalent behavior with a less confusing name
+
+#### common.util.concurrent
+
+  * Added `AbstractFuture.newCancellationCause()`
+  * Added `AbstractFuture.setFuture(ListenableFuture)`
+  * Added `Futures.getChecked`
+  * Added `Futures.catching` and `Futures.catchingAsync`
+  * Added `Futures.transformAsync`
+  * Added `Futures.withTimeout`
+  * Deprecated `FutureFallback` and `Futures.withFallback` methods - these are replaced with `Futures.catching`
+  * Deprecated `Futures.get` methods taking a `Class<X extends Exception>` - these are replaced with `Futures.getChecked`
+  * Deprecated `Futures.transform` methods taking an `AsyncFunction` - these are replaced with `Futures.transformAsync`

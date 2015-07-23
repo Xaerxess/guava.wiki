@@ -29,17 +29,19 @@ See [[UseGuavaInYourBuild]] for help integrating Guava into your build environme
 
 #### common.base
 
-  * `CharMatcher`
-    * Static factory methods equivalent to the `CharMatcher` constants have been added (for example, `CharMatcher.whitespace()`, which is equivalent to `CharMatcher.WHITESPACE`). Eventually, the constants will be deprecated and removed.
+  * Added `CharMatcher` static factory methods equivalent to the `CharMatcher` constants. For example, added `CharMatcher.whitespace()` which is equivalent to `CharMatcher.WHITESPACE`. Eventually, the constants will be deprecated and removed.
     * This is being done because using constants requires a large number of classes to be initialized when anything from `CharMatcher` is used; switching to static factory methods allows classes to be initialized only as needed for the type of `CharMatcher` actually being used.
-  * `Throwables.lazyStackTrace(Throwable)` - Returns a `List<StackTraceElement>` that may load the stack trace elements lazily. Useful if you want to get only the first N elements of the stack trace efficiently. Also added `lazyStackTraceIsLazy()`, a method that returns whether or not the above method is able to use the special implementation that makes it lazy on the current platform.
-  * `VerifyException` - Added constructor overloads taking a `Throwable` cause.
+  * Added `Throwables.lazyStackTrace(Throwable)` - Returns a `List<StackTraceElement>` that may load the stack trace elements lazily. Useful if you want to get only the first N elements of the stack trace efficiently.
+  * Added `lazyStackTraceIsLazy()`- Returns whether or not the above method is able to use the special implementation that makes it lazy on the current platform.
+  * Added `VerifyException` constructor overloads taking a `Throwable` cause.
 
 #### common.cache
 
 This package has graduated from `@Beta`, making it safe to use in library code.
 
-  * Exposed a type (`CacheLoader.UnsupportedLoadingOperationException`) and a factory method (`RemovalNotification.create`) that may be needed for writing a custom cache implementation.
+  * Added visibility of `CacheLoader.UnsupportedLoadingOperationException`
+  * Added `RemovalNotification.create`
+    * These should only be needed if creating a custom cache implementation
 
 #### common.collect
 

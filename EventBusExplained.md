@@ -60,6 +60,7 @@ To dispatch an event to listeners...
 # Glossary
 
 The `EventBus` system and code use the following terms to discuss event distribution:
+
 |Event | Any object that may be <em>posted</em> to a bus.|
 |:-----|:------------------------------------------------|
 |Subscribing|The act of registering a <em>listener</em> with an `EventBus`, so that its <em>handler methods</em> will receive events.|

@@ -148,15 +148,7 @@ A `Multimap<K, V>` is _not_ a `Map<K, Collection<V>>`, though such a map might b
 |:---------------|:--------------------|:---------------------|
 | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ArrayListMultimap.html'><code>ArrayListMultimap</code></a> | `HashMap`           | `ArrayList`          |
 | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/HashMultimap.html'><code>HashMultimap</code></a> | `HashMap`           | `HashSet`            |
-| 
-
-&lt;A href="http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/LinkedListMultimap.html"&gt;
-
-`LinkedListMultimap`
-
-Unknown end tag for &lt;/a&gt;
-
-`*` | `LinkedHashMap``*`  | `LinkedList``*`      |
+| <a href="http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/LinkedListMultimap.html"><code>LinkedListMultimap</code></a> `*` | `LinkedHashMap``*`  | `LinkedList``*`      |
 | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/LinkedHashMultimap.html'><code>LinkedHashMultimap</code></a>`**` | `LinkedHashMap`     | `LinkedHashSet`      |
 | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/TreeMultimap.html'><code>TreeMultimap</code></a> | `TreeMap`           | `TreeSet`            |
 | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/ImmutableListMultimap.html'><code>ImmutableListMultimap</code></a> | `ImmutableMap`      | `ImmutableList`      |
@@ -221,15 +213,7 @@ weightedGraph.row(v1); // returns a Map mapping v2 to 4, v3 to 20
 weightedGraph.column(v3); // returns a Map mapping v1 to 20, v2 to 5
 ```
 
-Typically, when you are trying to index on more than one key at a time, you will wind up with something like `Map<FirstName, Map<LastName, Person>>`, which is ugly and awkward to use.  Guava provides a new collection type, 
-
-&lt;A href="http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Table.html"&gt;
-
-`Table`
-
-Unknown end tag for &lt;/a&gt;
-
-, which supports this use case for any "row" type and "column" type.  `Table` supports a number of views to let you use the data from any angle, including
+Typically, when you are trying to index on more than one key at a time, you will wind up with something like `Map<FirstName, Map<LastName, Person>>`, which is ugly and awkward to use.  Guava provides a new collection type, <a href="http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Table.html"><code>Table</code></a>, which supports this use case for any "row" type and "column" type.  `Table` supports a number of views to let you use the data from any angle, including
   * <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Table.html#rowMap()'><code>rowMap()</code></a>, which views a `Table<R, C, V>` as a `Map<R, Map<C, V>>`.  Similarly, <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Table.html#rowKeySet()'><code>rowKeySet()</code></a> returns a `Set<R>`.
   * <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Table.html#row(R)'><code>row(r)</code></a> returns a non-null `Map<C, V>`.  Writes to the `Map` will write through to the underlying `Table`.
   * Analogous column methods are provided: <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Table.html#columnMap()'><code>columnMap()</code></a>, <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Table.html#columnKeySet()'><code>columnKeySet()</code></a>, and <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Table.html#column(C)'><code>column(c)</code></a>.  (Column-based access is somewhat less efficient than row-based access.)
@@ -265,7 +249,7 @@ A `RangeSet` describes a set of _disconnected, nonempty_ ranges.  When adding a 
 ```
    RangeSet<Integer> rangeSet = TreeRangeSet.create();
    rangeSet.add(Range.closed(1, 10)); // {[1, 10]}
-   rangeSet.add(Range.closedOpen(11, 15)); // disconnected range: {[1, 10], [11, 15)} 
+   rangeSet.add(Range.closedOpen(11, 15)); // disconnected range: {[1, 10], [11, 15)}
    rangeSet.add(Range.closedOpen(15, 20)); // connected range; {[1, 10], [11, 20)}
    rangeSet.add(Range.openClosed(0, 0)); // empty range; {[1, 10], [11, 20)}
    rangeSet.remove(Range.open(5, 10)); // splits [1, 10]; {[1, 5], [10, 10], [11, 20)}

@@ -116,6 +116,8 @@ The static methods in `HashCodes` have been moved to `HashCode`.
 
 `ByteStreams.asByteSource(byte[])` has been moved to `ByteSource.wrap(byte[])`. `CharStreams.asCharSource(String)` has been moved to `CharSource.wrap(CharSequence)`.
 
+`ListeningScheduledExecutorService` now returns the new `ListenableScheduledFuture` type from its `schedule*` methods. To implement this, methods on `MoreExecutors.listeningDecorator` executors have been changed to no longer directly call the corresponding methods on the delegate. For example, the decorator's `schedule(Callable, long, TimeUnit)` now calls the delegate's `schedule(Runnable, long, TimeUnit)`.
+
 Some changes have been made to the `Service` interface. `start()`, `startAndWait()`, `stop()` and `stopAndWait()` have been deprecated in favor of new `startAsync()`, `stopAsync()`, `awaitRunning()` and `awaitTerminated()` methods.
 
 ### Other notable changes

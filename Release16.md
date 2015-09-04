@@ -23,7 +23,7 @@ If you don't use managed dependencies, you can also just manually download JARs 
 
 ## Issues resolved
 
-[14 issues](http://code.google.com/p/guava-libraries/issues/list?can=1&q=milestone%3DRelease16+status%3DFixed&sort=id+-owner&colspec=ID+Type+Status+Milestone+Summary&nobtn=Update) are resolved in this release.
+[19 issues](https://github.com/google/guava/issues?utf8=%E2%9C%93&q=milestone%3A16.0+is%3Aclosed+) are resolved in this release.
 
 ## API Changes
 

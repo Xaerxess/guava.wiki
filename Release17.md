@@ -21,7 +21,7 @@ See [[UseGuavaInYourBuild]] for help integrating Guava into your build environme
 
 ## Issues resolved
 
-[8 issues](http://code.google.com/p/guava-libraries/issues/list?can=1&q=milestone%3DRelease17+status%3DFixed&sort=id+-owner&colspec=ID+Type+Status+Milestone+Summary&nobtn=Update) are resolved in this release.
+[11 issues](https://github.com/google/guava/issues?utf8=%E2%9C%93&q=milestone%3A17.0+is%3Aclosed+) are resolved in this release.
 
 ## API Changes
 
@@ -65,7 +65,7 @@ To build a combined report of the API changes between release 17.0 and any older
 
 ## A note on `BloomFilter`
 
-Release 17 fixes an issue ([1119](https://code.google.com/p/guava-libraries/issues/detail?id=1119)) with the performance of very large `BloomFilter`s. For most users, this fix should be completely transparent. `BloomFilter` objects serialized with a previous version of Guava will be deserializable by and work fine in Guava 17. However, `BloomFilter`s created by Guava 17 will _not_ be deserializable by previous versions of Guava. This should still only affect you if both of the following are true:
+Release 17 fixes an issue ([1119](https://github.com/google/guava/issues/1119)) with the performance of very large `BloomFilter`s. For most users, this fix should be completely transparent. `BloomFilter` objects serialized with a previous version of Guava will be deserializable by and work fine in Guava 17. However, `BloomFilter`s created by Guava 17 will _not_ be deserializable by previous versions of Guava. This should still only affect you if both of the following are true:
 
   * You are serializing `BloomFilter`s and sending them from one server or process to another.
   * You can't upgrade all your servers to Guava 17 at the same time.

@@ -10,7 +10,7 @@ Just tell people about Guava.  We believe that a bigger, more involved community
 
 If you come across a bug in Guava, _please_ file a bug report.  Guava gets used in production at Google, so it's rare for bugs to survive very long without us noticing, but bugs do happen.
 
-Warning us of a bug is possibly the single most valuable contribution you can make to Guava.  If you encounter a bug that hasn't already been filed, [please file a report](http://code.google.com/p/guava-libraries/issues/entry) with an [SSCCE](http://sscce.org/) demonstrating the bug.
+Warning us of a bug is possibly the single most valuable contribution you can make to Guava.  If you encounter a bug that hasn't already been filed, [please file a report](https://github.com/google/guava/issues/new) with an [SSCCE](http://sscce.org/) demonstrating the bug.
 
 If you think something _might_ be a bug, but you're not sure, ask on StackOverflow or on guava-discuss.
 

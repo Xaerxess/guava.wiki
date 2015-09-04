@@ -21,7 +21,7 @@ If you don't use managed dependencies, you can also just manually download JARs 
 
 ## A note on JEE6 / CDI 1.0
 
-A [workaround](https://code.google.com/p/guava-libraries/issues/detail?id=1433) added in Guava 15.0 to make it compatible with CDI 1.1 (used in JEE7 containers) caused problems for Guava with CDI 1.0 (used in JEE6 containers).
+A [workaround](https://github.com/google/guava/issues/1433) added in Guava 15.0 to make it compatible with CDI 1.1 (used in JEE7 containers) caused problems for Guava with CDI 1.0 (used in JEE6 containers).
 
 If you're using Guava in a CDI 1.0 environment, you should use [guava-15.0-cdi1.0.jar](http://central.maven.org/maven2/com/google/guava/guava/15.0/guava-15.0-cdi1.0.jar) instead of the normal Guava jar. In Maven, the dependency can be specified as:
 
@@ -36,7 +36,7 @@ If you're using Guava in a CDI 1.0 environment, you should use [guava-15.0-cdi1.
 
 ## Issues resolved
 
-[38 issues](http://code.google.com/p/guava-libraries/issues/list?can=1&q=milestone%3DRelease15+status%3DFixed&sort=id+-owner&colspec=ID+Type+Status+Milestone+Summary&nobtn=Update) are resolved in this release.
+[53 issues](https://github.com/google/guava/issues?utf8=%E2%9C%93&q=milestone%3A15.0+is%3Aclosed+) are resolved in this release.
 
 ## API Changes
 

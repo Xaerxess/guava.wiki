@@ -31,7 +31,7 @@ To build a combined report of the API changes between release 10.0.1 and any old
 
 ## Issues resolved
 
-[Issues fixed](http://code.google.com/p/guava-libraries/issues/list?can=1&q=milestone%3DRelease10+status%3DFixed&sort=id+-owner&colspec=ID+Type+Status+Milestone+Summary&nobtn=Update)
+[Issues fixed](https://github.com/google/guava/issues?utf8=%E2%9C%93&q=milestone%3A10.0+is%3Aclosed+)
 
 ## Additions
 

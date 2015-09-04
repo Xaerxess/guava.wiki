@@ -25,11 +25,11 @@ If you don't use managed dependencies, you can also just manually download JARs 
 
 ## Issues resolved
 
-[18 issues](http://code.google.com/p/guava-libraries/issues/list?can=1&q=milestone%3DRelease13+status%3DFixed&sort=id+-owner&colspec=ID+Type+Status+Milestone+Summary&nobtn=Update) are resolved in this release.
+[26 issues](https://github.com/google/guava/issues?utf8=%E2%9C%93&q=milestone%3A13.0+is%3Aclosed+) are resolved in this release.
 
 ## Changes between 13.0 and 13.0.1
 
-[Fixed guava-gwt artifact.](http://code.google.com/p/guava-libraries/issues/detail?id=1097)
+[Fixed guava-gwt artifact.](https://github.com/google/guava/issues/1097)
 
 ## API Changes
 
@@ -111,7 +111,8 @@ Removed Files.getDigest and ByteStreams.getDigest in favor of Files.hash and Byt
 
 Made findbugs a provided dependency to avert dep conflicts when using findbugs 2.0.  The side-effect of this change is that projects which relied upon Guava to grant access to the JSR-305 annotations "for free" will break unless they provide their own direct dependency on that jar (or an equivalent).  Projects should always have been directly depending on JSR-305 (per maven best-practice), but this change makes that should into a must.
 
-Caliper benchmarks for much of Guava have been [open-sourced](http://code.google.com/p/guava-libraries/source/browse/#git%2Fguava-tests%2Fbenchmark).
+Caliper benchmarks for much of Guava have been
+[open-sourced](https://github.com/google/guava/tree/master/guava-tests/benchmark/com/google/common).
 
 `LinkedHashMultimap` has been entirely rewritten, reducing its memory consumption by ~50%.  (Previously, it was one of the worst potential memory hogs in the library.)
 

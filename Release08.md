@@ -2,7 +2,7 @@
 
 Release 08 was released on January 27, 2011.  (See ReleaseHistory.)
 
-[Download it](http://guava-libraries.googlecode.com/files/guava-r08.zip)
+[Download it](https://github.com/google/guava/archive/v8.0.zip)
 
 Javadocs are included, but more complete javadocs (using the "-linksource" and "-use" javadoc options) are always available on-line:
 
@@ -22,4 +22,4 @@ To build a combined report of the API changes between release 08 and any older r
 
 ## Issues resolved
 
-[Issues fixed](http://code.google.com/p/guava-libraries/issues/list?can=1&q=milestone%3DRelease08+status%3DFixed&sort=id+-owner&colspec=ID+Type+Status+Milestone+Summary&nobtn=Update)
+[Issues fixed](https://github.com/google/guava/issues?utf8=%E2%9C%93&q=milestone%3A8.0+is%3Aclosed+)

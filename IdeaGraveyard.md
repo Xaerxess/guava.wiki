@@ -1,6 +1,6 @@
 The goal for this page is to flesh it out to contain a reasonably complete explanation of why we rejected each of these ideas.
 
-Something missing? [Search for an issue report, or file a new one.](http://code.google.com/p/guava-libraries/issues/list?can=1) Let us know on the issue discussion if you think an idea belongs here.
+Something missing? [Search for an issue report, or file a new one.](https://github.com/google/guava/issues?q=is%3Aissue) Let us know on the issue discussion if you think an idea belongs here.
 
 ## com.google.common.base
 
@@ -14,15 +14,15 @@ Instead, we released [AutoValue](http://goo.gl/Ter394). This makes it easy to ju
 
 ### Functions/Predicates for n >= 2 inputs
 
-Part of the debate here is similar to the debate over tuples: When should we use generic interfaces, and when should we use specialized interfaces? The way we've leaned in Guava is toward specialized interfaces: We provide Range instead of Pair, and we provide Equivalence instead of BinaryPredicate. (If we could convince ourselves to add reduce(), we'd probably provide Reducer instead of BinaryFunction. But more likely still is that we'd provide methods like [IntMath.sum](http://code.google.com/p/guava-libraries/issues/detail?id=309).) We even have CharMatcher in addition to Predicate, CacheLoader in addition to Function, and so forth.
+Part of the debate here is similar to the debate over tuples: When should we use generic interfaces, and when should we use specialized interfaces? The way we've leaned in Guava is toward specialized interfaces: We provide Range instead of Pair, and we provide Equivalence instead of BinaryPredicate. (If we could convince ourselves to add reduce(), we'd probably provide Reducer instead of BinaryFunction. But more likely still is that we'd provide methods like [IntMath.sum](https://github.com/google/guava/issues/309).) We even have CharMatcher in addition to Predicate, CacheLoader in addition to Function, and so forth.
 
-Another part of the debate is about widespread functional programming in Java. In a pre-Java 8 world, the language's verbosity (especially for anonymous classes and for generics) gets in our way. We've written [about the downsides of functional programming in Java](http://code.google.com/p/guava-libraries/wiki/FunctionalExplained#caveats) before. Still, there are cases in which it makes sense. We've tried to capture most of those with Function and Predicate, but if you need more complex types, have a look at [other Java libraries for functional programming](http://stackoverflow.com/q/1267297/28465).
+Another part of the debate is about widespread functional programming in Java. In a pre-Java 8 world, the language's verbosity (especially for anonymous classes and for generics) gets in our way. We've written [about the downsides of functional programming in Java](https://github.com/google/guava/wiki/FunctionalExplained#caveats) before. Still, there are cases in which it makes sense. We've tried to capture most of those with Function and Predicate, but if you need more complex types, have a look at [other Java libraries for functional programming](http://stackoverflow.com/q/1267297/28465).
 
 Why did we draw the line at single-input functions and predicates? It was a judgment call based on the frequency that single-input and multi-input versions are used, the growing verbosity as the number of inputs increases, and the temptations of overuse. While we can imagine code that needs to perform a SQL JOIN on two Maps, join(Map<K, V1>, Map<K, V2>, BiFunction<V1, V2, O>) is unlikely to be a widely usable solution, for functionality, performance, and verbosity reasons. We would rather add a pseudo-database class (maybe one day...) than provide short wrappers that leave users wanting more.
 
 ### `Predicates.sameAs()`
 
-See Issue 355 (on Google Code) (thanks, lnezda).
+See [Issue 355](https://github.com/google/guava/issues/355) (thanks, lnezda).
 
 We experimented with this internally, but we found that all of its users could be better served in other ways.
 
@@ -109,7 +109,7 @@ After:
 
 4) CountingIterator can be used to test that an Iterator's contents are lazily evaluated. This works well enough, though there's also some uncertainty around what to track: (a) only the number of calls to next() or (b) any call that looks ahead at a new element (i.e., the number of next() calls, plus 1 if there was a trailing hasNext() call). As an alternative, you may be able to use a ListIterator, which exposes nextIndex().
 
-5) CountingIterator can be defined as an `Iterator<Counted<E>>` so that it can be used as input to methods like transform(), filter(), and toMap(). However, such code tends to be unusually verbose as Java functional code goes. It's a candidate for [rewriting with a for() loop](https://code.google.com/p/guava-libraries/wiki/FunctionalExplained#caveats).
+5) CountingIterator can be defined as an `Iterator<Counted<E>>` so that it can be used as input to methods like transform(), filter(), and toMap(). However, such code tends to be unusually verbose as Java functional code goes. It's a candidate for [rewriting with a for() loop](https://github.com/google/guava/wiki/FunctionalExplained#caveats).
 
 One more thing that I discovered was some weirdness in how CountingIterator's getIndex() method behaves. The method's value is incremented at each call to next(), so at any given time, getIndex() may be equal to the "natural" loop index (after a call to next()) or one greater (before the call to next() -- notably including after the end of the loop, at which point it's equal to size()). Statefulness is a necessary property of iterators, but it gets worse here: You need to call either next() or getIndex() first, and your choice affects the value in subtle ways. The `Iterator<Counted<E>>` approach outlined above can solve the statefulness problem, though it makes CountingIterator less suitable for the lazy-evaluation testing described in (4).
 
@@ -140,7 +140,7 @@ For the remaining cases, using a copy factory wrapped around `Arrays.asList` is 
 
 TODO(kevinb): fill in
 
-Note that we may still add <a href='http://code.google.com/p/guava-libraries/issues/detail?id=320'><code>ImmutableMap.copyOf(Iterable&lt;Entry&gt;)</code></a>.
+Note that we may still add [`ImmutableMap.copyOf(Iterable<Entry>)`](https://github.com/google/guava/issues/320).
 
 ### `Lists.equalIgnoringOrder(list1, list2)`
 As Kevin stated on StackOverflow, "the fact that you want to do this in the first place is a strong signal that you want one or both of these collections to be represented as Multisets in the first place. They cannot really logically be Lists if you don't care about their order. If you do represent both as Multisets, then guess what? You've got your single-method-call solution!"

@@ -43,7 +43,7 @@ When upgrading to version 11.0.2, all Cache references should be changed to Load
 
 ## Issues resolved
 
-[Issues fixed](http://code.google.com/p/guava-libraries/issues/list?can=1&q=milestone%3DRelease11+status%3DFixed&sort=id+-owner&colspec=ID+Type+Status+Milestone+Summary&nobtn=Update)
+[Issues fixed](https://github.com/google/guava/issues?utf8=%E2%9C%93&q=milestone%3A11.0+is%3Aclosed+)
 
 ## Additions
 

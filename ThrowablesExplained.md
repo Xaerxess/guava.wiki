@@ -72,7 +72,7 @@ Non-Java 7 users are stuck. They'd like to write code like the following, but th
 
 The solution is to replace `throw t` with `throw Throwables.propagate(t)`. In this limited circumstance, `Throwables.propagate` behaves identically to the original code. However, it's easy to write code with `Throwables.propagate` that has other, hidden behavior. In particular, note that the above pattern works only with `RuntimeException` and `Error`. If the `catch` block may catch checked exceptions, you'll also need some calls to `propagateIfInstanceOf` in order to preserve behavior, as `Throwables.propagate` can't directly propagate a checked exception.
 
-Overall, this use of `propagate` is so-so. It's unnecessary under Java 7. Under other versions, it saves a small amount of duplication, but so could a simple Extract Method refactoring. Additionally, use of `propagate` [makes it easy to accidentally wrap checked exceptions](http://code.google.com/p/guava-libraries/source/detail?r=287bc67cac97052b13cbbc0358aed8054b14bd4a).
+Overall, this use of `propagate` is so-so. It's unnecessary under Java 7. Under other versions, it saves a small amount of duplication, but so could a simple Extract Method refactoring. Additionally, use of `propagate` [makes it easy to accidentally wrap checked exceptions](https://github.com/google/guava/commit/287bc67cac97052b13cbbc0358aed8054b14bd4a).
 
 ### Unnecessary: Converting from `throws Throwable` to `throws Exception`
 

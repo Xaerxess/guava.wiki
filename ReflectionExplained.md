@@ -13,7 +13,7 @@ System.out.println(stringList.getClass().isAssignableFrom(intList.getClass()));
 
 **Guava provides**<a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/reflect/TypeToken.html'><code>TypeToken</code></a>, which uses reflection-based tricks to allow you to manipulate and query generic types, even at runtime.**Think of a `TypeToken` as a way of creating, manipulating, and querying `Type` (and, implicitly `Class`) objects in a way that respects generics.**
 
-Note to Guice users: `TypeToken` is similar to <a href='http://code.google.com/p/google-guice/'>Guice</a>'s <a href='http://google-guice.googlecode.com/git/javadoc/com/google/inject/TypeLiteral.html'><code>TypeLiteral</code></a> class, but with one important difference: it supports non-reified types such as `T`, `List<T>` or even `List<? extends Number>`; while `TypeLiteral` does not. `TypeToken` is also serializable and offers numerous additional utility methods.
+Note to Guice users: `TypeToken` is similar to [Guice](https://github.com/google/guice)'s [`TypeLiteral`](https://google.github.io/guice/api-docs/latest/javadoc/com/google/inject/TypeLiteral.html) class, but with one important difference: it supports non-reified types such as `T`, `List<T>` or even `List<? extends Number>`; while `TypeLiteral` does not. `TypeToken` is also serializable and offers numerous additional utility methods.
 
 ### Background: Type Erasure and Reflection
 

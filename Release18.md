@@ -23,7 +23,7 @@ See [[UseGuavaInYourBuild]] for help integrating Guava into your build environme
 
 ## Issues resolved
 
-[16 issues](http://code.google.com/p/guava-libraries/issues/list?can=1&q=milestone%3DRelease18+status%3DFixed&sort=id+-owner&colspec=ID+Type+Status+Milestone+Summary&nobtn=Update) are resolved in this release.
+[21 issues](https://github.com/google/guava/issues?q=milestone%3A18.0+is%3Aclosed) are resolved in this release.
 
 ## API Changes
 

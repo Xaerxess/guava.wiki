@@ -19,12 +19,12 @@ If you don't use managed dependencies, you can also just manually download JARs 
 
 ## Issues resolved
 
-[43 issues](http://code.google.com/p/guava-libraries/issues/list?can=1&q=milestone%3DRelease12+status%3DFixed&sort=id+-owner&colspec=ID+Type+Status+Milestone+Summary&nobtn=Update) are resolved in this release (a record, among somewhat on-time releases).
+[43 issues](https://github.com/google/guava/issues?utf8=%E2%9C%93&q=milestone%3A12.0+is%3Aclosed+) are resolved in this release (a record, among somewhat on-time releases).
 
-Notably, [FinalizableReferenceQueue no longer keeps unused ClassLoader alive](http://code.google.com/p/guava-libraries/issues/detail?id=92), [an OGSi bundle is included](http://code.google.com/p/guava-libraries/issues/detail?id=688), and [CacheBuilder users must opt in to stats collection](http://code.google.com/p/guava-libraries/issues/detail?id=863).
+Notably, [FinalizableReferenceQueue no longer keeps unused ClassLoader alive](https://github.com/google/guava/issues/92), [an OGSi bundle is included](https://github.com/google/guava/issues/688), and [CacheBuilder users must opt in to stats collection](https://github.com/google/guava/issues/863).
 
 ## Changes between 12.0 and 12.0.1
-Resolved a major [performance regression](http://code.google.com/p/guava-libraries/issues/detail?id=1055) in LoadingCache.
+Resolved a major [performance regression](https://github.com/google/guava/issues/1055) in LoadingCache.
 
 ## API Changes
 

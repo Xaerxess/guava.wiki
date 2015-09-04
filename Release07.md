@@ -2,7 +2,7 @@
 
 Release 07 was released on September 22, 2010.
 
-[Download it](http://guava-libraries.googlecode.com/files/guava-r07.zip) (includes GWT jar)
+[Download it](https://github.com/google/guava/archive/v7.0.zip) (includes GWT jar)
 
 Maven: [com.google.guava:guava:r07](http://repo2.maven.org/maven2/com/google/guava/guava/r07/) (Sorry, no GWT artifact in maven.)
 
@@ -16,4 +16,4 @@ To build a combined report of the API changes between release 07 and any older r
 
 ## Issues resolved
 
-[Issues fixed](http://code.google.com/p/guava-libraries/issues/list?can=1&q=milestone%3DRelease07+status%3DFixed&sort=id+-owner&colspec=ID+Type+Status+Milestone+Summary&nobtn=Update)
+[Issues fixed](https://github.com/google/guava/issues?utf8=%E2%9C%93&q=milestone%3A7.0+is%3Aclosed+)

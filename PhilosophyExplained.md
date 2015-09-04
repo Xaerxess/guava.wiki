@@ -74,7 +74,7 @@ Guava originated from the now-defunct Google Collections API.  However,  the Goo
 The Guava community is very active.  Generally speaking:
 
   * Ask for help on a specific question or problem on [StackOverflow](http://stackoverflow.com/questions/ask?tags=java+guava).
-  * File feature requests, bug reports, and the like under the [Issues tab](http://code.google.com/p/guava-libraries/issues/list).
+  * File feature requests, bug reports, and the like under [Issues](https://github.com/google/guava/issues).
   * General discussion that doesn't fit into these categories takes place on [our discussion group](http://groups.google.com/group/guava-discuss).
 
 The Guava team is generally highly active in all of these areas.

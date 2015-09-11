@@ -21,7 +21,7 @@ Immutable objects have many advantages, including:
 
   * Safe for use by untrusted libraries.
   * Thread-safe: can be used by many threads with no risk of race conditions.
-  * Doesn't need to support mutation, and can make time and space savings with that assumption.  All immutable collection implementations are more memory-efficient than their mutable siblings ([analysis](http://code.google.com/p/memory-measurer/wiki/ElementCostInDataStructures))
+  * Doesn't need to support mutation, and can make time and space savings with that assumption.  All immutable collection implementations are more memory-efficient than their mutable siblings ([analysis](https://github.com/DimitrisAndreou/memory-measurer/blob/master/ElementCostInDataStructures.txt))
   * Can be used as a constant, with the expectation that it will remain fixed
 
 Making immutable copies of objects is a good defensive programming technique.  Guava provides simple, easy-to-use immutable versions of each standard `Collection` type, including Guava's own `Collection` variations.

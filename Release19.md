@@ -1,5 +1,6 @@
 # Guava Release 19.0: Release Notes
 
+  * 19.0-rc2 was released on September 17, 2015.
   * 19.0-rc1 was released on July 23, 2015.
 
 (See [[ReleaseHistory]].)
@@ -10,20 +11,20 @@
 
 |     | **Guava** | **Guava (GWT)** |
 |:----|:----------|:----------------|
-| **Maven Identifier** | [com.google.guava:guava:19.0-rc1](http://search.maven.org/#artifactdetails%7Ccom.google.guava%7Cguava%7C19.0-rc1%7Cbundle) | [com.google.guava:guava-gwt:19.0-rc1](http://search.maven.org/#artifactdetails%7Ccom.google.guava%7Cguava-gwt%7C19.0-rc1%7Cbundle) |
-| **Jar** | [guava-19.0-rc1.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava/18.0/guava-18.0.jar) | [guava-gwt-19.0-rc1.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-gwt/19.0-rc1/guava-gwt-19.0-rc1.jar) |
-| **Javadoc** | [guava-19.0-rc1-javadoc.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava/19.0-rc1/guava-19.0-rc1-javadoc.jar) | [guava-gwt-19.0-rc1-javadoc.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-gwt/19.0-rc1/guava-gwt-19.0-rc1-javadoc.jar) |
-| **Sources** | [guava-19.0-rc1-sources.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava/19.0-rc1/guava-19.0-rc1-sources.jar) | [guava-gwt-19.0-rc1-sources.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-gwt/19.0-rc1/guava-gwt-19.0-rc1-sources.jar) |
+| **Maven Identifier** | [com.google.guava:guava:19.0-rc2](http://search.maven.org/#artifactdetails%7Ccom.google.guava%7Cguava%7C19.0-rc2%7Cbundle) | [com.google.guava:guava-gwt:19.0-rc2](http://search.maven.org/#artifactdetails%7Ccom.google.guava%7Cguava-gwt%7C19.0-rc2%7Cbundle) |
+| **Jar** | [guava-19.0-rc2.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava/19.0-rc2/guava-19.0-rc2.jar) | [guava-gwt-19.0-rc2.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-gwt/19.0-rc2/guava-gwt-19.0-rc2.jar) |
+| **Javadoc** | [guava-19.0-rc2-javadoc.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava/19.0-rc2/guava-19.0-rc2-javadoc.jar) | [guava-gwt-19.0-rc2-javadoc.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-gwt/19.0-rc2/guava-gwt-19.0-rc2-javadoc.jar) |
+| **Sources** | [guava-19.0-rc2-sources.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava/19.0-rc2/guava-19.0-rc2-sources.jar) | [guava-gwt-19.0-rc2-sources.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-gwt/19.0-rc2/guava-gwt-19.0-rc2-sources.jar) |
 
 See [[UseGuavaInYourBuild]] for help integrating Guava into your build environment.
 
 ## Issues resolved
 
-[35 issues](https://github.com/google/guava/issues?q=milestone%3A19.0+is%3Aclosed) are resolved in this release.
+[38 issues](https://github.com/google/guava/issues?q=milestone%3A19.0+is%3Aclosed) are resolved in this release.
 
 ## API Changes
 
-[Full JDiff Report](http://google.github.io/guava/releases/19.0-rc1/api/diffs/) of changes since release 18.0.
+[Full JDiff Report](http://google.github.io/guava/releases/19.0-rc2/api/diffs/) of changes since release 18.0.
 
 ### Significant API additions and changes
 

@@ -5,7 +5,7 @@
 
 (See [[ReleaseHistory]].)
 
-[Full API Documentation](http://google.github.io/guava/releases/19.0-rc1/api/docs/)
+[Full API Documentation](http://google.github.io/guava/releases/19.0-rc2/api/docs/)
 
 ## Using Guava in your project
 

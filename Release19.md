@@ -93,6 +93,7 @@ Added factory and builder methods for various `ImmutableMap`s and `ImmutableMult
 
 #### common.util.concurrent
 
+  * A `CancellationException` from our `ListenableFuture` implementations no longer chains in a stack trace that shows where `cancel` was called. To reenable these stack traces, set system property `guava.concurrent.generate_cancellation_cause` to `true`.
   * `Futures.getChecked`, the replacement for `Futures.get` (see below), has become stricter. It now rejects calls that pass an [unsuitable exception type](http://google.github.io/guava/releases/19.0-rc1/api/docs/com/google/common/util/concurrent/Futures.html#getChecked(java.util.concurrent.Future, java.lang.Class)), even if the input `Future` succeeded. Previously, it would reject only calls in which the input `Future` had failed.
   * Added `AbstractFuture.newCancellationCause()`
   * Added `AbstractFuture.setFuture(ListenableFuture)`

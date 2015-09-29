@@ -23,6 +23,10 @@ See [[UseGuavaInYourBuild]] for help integrating Guava into your build environme
 - Incompatible changes to GWT and Guava are coming. Guava 19 works with versions of GWT prior to the forthcoming GWT 2.8.0 but will in many cases *not* work with GWT 2.8.0. Once GWT 2.8.0 is out, we will release Guava 20, which will *require* GWT 2.8.0.
 - Guava 19 adds support for many `util.concurrent` APIs under GWT.
 
+## J2ObjC notes
+
+- Guava is now annotated for use with [the J2ObjC transpiler](http://j2objc.org/).
+
 ## Issues resolved
 
 [38 issues](https://github.com/google/guava/issues?q=milestone%3A19.0+is%3Aclosed) are resolved in this release.

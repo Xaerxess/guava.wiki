@@ -5,7 +5,9 @@
 
 (See [[ReleaseHistory]].)
 
-[Full API Documentation](http://google.github.io/guava/releases/19.0-rc2/api/docs/)
+API documentation:
+  * [guava](http://google.github.io/guava/releases/19.0-rc2/api/docs/)
+  * [guava-testlib](http://www.javadoc.io/doc/com.google.guava/guava-testlib/19.0-rc2)
 
 ## Using Guava in your project
 

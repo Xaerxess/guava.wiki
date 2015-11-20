@@ -109,4 +109,4 @@
   * [[Glossary|GuavaTermsExplained]]
   * [Mailing List](http://groups.google.com/group/guava-discuss)
   * [Stack Overflow](http://stackoverflow.com/questions/tagged/guava)
-  * [Footprint of JDK/Guava data structures](http://code.google.com/p/memory-measurer/wiki/ElementCostInDataStructures)
+  * [Footprint of JDK/Guava data structures](https://github.com/DimitrisAndreou/memory-measurer/blob/master/ElementCostInDataStructures.txt)

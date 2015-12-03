@@ -36,7 +36,7 @@ See [[UseGuavaInYourBuild]] for help integrating Guava into your build environme
 
 ## API Changes
 
-[Full JDiff Report](http://google.github.io/guava/releases/19.0-rc2/api/diffs/) of changes since release 18.0.
+[Full JDiff Report](http://google.github.io/guava/releases/19.0-rc3/api/diffs/) of changes since release 18.0.
 
 Note: for some reason, this diff is showing interface methods as having changed from non-abstract to abstract, resulting in many APIs with no changes showing up as having changes.
 

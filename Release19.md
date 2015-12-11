@@ -1,5 +1,6 @@
 # Guava Release 19.0: Release Notes
 
+  * 19.0 was released on December 9, 2015.
   * 19.0-rc3 was released on December 1, 2015.
   * 19.0-rc2 was released on September 17, 2015.
   * 19.0-rc1 was released on July 23, 2015.
@@ -7,17 +8,17 @@
 (See [[ReleaseHistory]].)
 
 API documentation:
-  * [guava](http://google.github.io/guava/releases/19.0-rc3/api/docs/)
-  * [guava-testlib](http://www.javadoc.io/doc/com.google.guava/guava-testlib/19.0-rc3)
+  * [guava](http://google.github.io/guava/releases/19.0/api/docs/)
+  * [guava-testlib](http://www.javadoc.io/doc/com.google.guava/guava-testlib/19.0)
 
 ## Using Guava in your project
 
 |     | **Guava** | **Guava (GWT)** |
 |:----|:----------|:----------------|
-| **Maven Identifier** | [com.google.guava:guava:19.0-rc3](http://search.maven.org/#artifactdetails%7Ccom.google.guava%7Cguava%7C19.0-rc3%7Cbundle) | [com.google.guava:guava-gwt:19.0-rc3](http://search.maven.org/#artifactdetails%7Ccom.google.guava%7Cguava-gwt%7C19.0-rc3%7Cbundle) |
-| **Jar** | [guava-19.0-rc3.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava/19.0-rc3/guava-19.0-rc3.jar) | [guava-gwt-19.0-rc3.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-gwt/19.0-rc3/guava-gwt-19.0-rc3.jar) |
-| **Javadoc** | [guava-19.0-rc3-javadoc.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava/19.0-rc3/guava-19.0-rc3-javadoc.jar) | [guava-gwt-19.0-rc3-javadoc.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-gwt/19.0-rc3/guava-gwt-19.0-rc3-javadoc.jar) |
-| **Sources** | [guava-19.0-rc3-sources.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava/19.0-rc3/guava-19.0-rc3-sources.jar) | [guava-gwt-19.0-rc3-sources.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-gwt/19.0-rc3/guava-gwt-19.0-rc3-sources.jar) |
+| **Maven Identifier** | [com.google.guava:guava:19.0](http://search.maven.org/#artifactdetails%7Ccom.google.guava%7Cguava%7C19.0%7Cbundle) | [com.google.guava:guava-gwt:19.0](http://search.maven.org/#artifactdetails%7Ccom.google.guava%7Cguava-gwt%7C19.0%7Cbundle) |
+| **Jar** | [guava-19.0.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava/19.0/guava-19.0.jar) | [guava-gwt-19.0.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-gwt/19.0/guava-gwt-19.0.jar) |
+| **Javadoc** | [guava-19.0-javadoc.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava/19.0/guava-19.0-javadoc.jar) | [guava-gwt-19.0-javadoc.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-gwt/19.0/guava-gwt-19.0-javadoc.jar) |
+| **Sources** | [guava-19.0-sources.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava/19.0/guava-19.0-sources.jar) | [guava-gwt-19.0-sources.jar](http://search.maven.org/remotecontent?filepath=com/google/guava/guava-gwt/19.0/guava-gwt-19.0-sources.jar) |
 
 See [[UseGuavaInYourBuild]] for help integrating Guava into your build environment.
 
@@ -37,7 +38,7 @@ See [[UseGuavaInYourBuild]] for help integrating Guava into your build environme
 
 ## API Changes
 
-[Full JDiff Report](http://google.github.io/guava/releases/19.0-rc3/api/diffs/) of changes since release 18.0.
+[Full JDiff Report](http://google.github.io/guava/releases/19.0/api/diffs/) of changes since release 18.0.
 
 Note: for some reason, this diff is showing interface methods as having changed from non-abstract to abstract, resulting in many APIs with no changes showing up as having changes.
 

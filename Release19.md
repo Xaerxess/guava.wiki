@@ -34,7 +34,7 @@ See [[UseGuavaInYourBuild]] for help integrating Guava into your build environme
 
 ## Issues resolved
 
-[38 issues](https://github.com/google/guava/issues?q=milestone%3A19.0+is%3Aclosed) are resolved in this release.
+[42 issues](https://github.com/google/guava/issues?q=milestone%3A19.0+is%3Aclosed) are resolved in this release.
 
 ## API Changes
 

@@ -8,7 +8,7 @@ Developers may use several different kinds of build system to compile/package th
 <dependency>
     <groupId>com.google.guava</groupId>
     <artifactId>guava</artifactId>
-    <version>12.0</version>
+    <version>19.0</version>
 </dependency>
 ```
 
@@ -30,7 +30,7 @@ Then one can add the guava dependency in the dependencies section like so:
 
 ```
 dependencies {
-  compile group: 'com.google.guava', name: 'guava', version: '12.0'
+  compile group: 'com.google.guava', name: 'guava', version: '19.0'
 }
 ```
 
@@ -43,7 +43,7 @@ Scala note: The Scala compiler, unlike the Java compiler, <a href='https://issue
 [Ivy](http://ant.apache.org/ivy/) is a dependency management system for builds.  Ivy users should add the following line to the dependencies section of the ivy.xml file for any module that depends on Guava:
 
 ```
-<dependency org="com.google.guava" name="guava" rev="12.0" />
+<dependency org="com.google.guava" name="guava" rev="19.0" />
 ```
 
 and make sure that the "public" resolver is used.
@@ -57,7 +57,7 @@ Scala note: The Scala compiler, unlike the Java compiler, <a href='https://issue
 With [Buildr](http://buildr.apache.org), include this:
 
 ```
-compile.with 'com.google.guava:guava:jar:10.0.1'
+compile.with 'com.google.guava:guava:jar:19.0'
 ```
 
 JSR-305 note: If you are using JSR-305 annotations (Guava's only dependency) in your own code, you must declare that dependency directly.
@@ -66,7 +66,7 @@ Scala note: The Scala compiler, unlike the Java compiler, <a href='https://issue
 
 # Manual Dependencies
 
-You can also just manually download JARs for the classes, sources and javadocs. See the appropriate release page, e.g. [[Release10|Release10]].
+You can also just manually download JARs for the classes, sources and javadocs. See the appropriate release page, e.g. [[Release19|Release19]].
 
 # What about GWT?
 

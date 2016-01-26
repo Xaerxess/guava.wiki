@@ -60,18 +60,22 @@ If you wish to get a `List`, just use `Lists.newArrayList(splitter.split(string)
 
 **Warning:** splitter instances are always immutable.  The splitter configuration methods will always return a new `Splitter`, which you must use to get the desired semantics.  This makes any `Splitter` thread safe, and usable as a `static final` constant.
 
+<!--
 <a href='Hidden comment: 
 = Escaper =
 Escaping strings correctly -- converting them into a format safe for inclusion in e.g. an XML document or a Java source file -- can be a tricky business, and critical for security reasons.  Guava provides a flexible API for escaping text, and a number of built-in escapers, in the com.google.common.escape package.
 
 All escapers in Guava extend the [http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/escape/Escaper.html Escaper] abstract class, and support the method String escape(String).  Built-in Escaper instances can be found in several classes, depending on your needs: [http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/html/HtmlEscapers.html HtmlEscapers], [http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/xml/XmlEscapers.html XmlEscapers], [http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/escape/SourceCodeEscapers.html SourceCodeEscapers], [http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/net/UriEscapers.html UriEscapers], or you can build your own with [http://google.github.io/guava/releases/snapshot/api/docs/ an Escapers.Builder].  To inspect an Escaper, you can use Escapers.computeReplacement to find the replacement string for a given character.
 '></a>
+-->
 
 # CharMatcher
 In olden times, our `StringUtil` class grew unchecked, and had
 many methods like these:
-| `allAscii` | `collapse` | `collapseControlChars` | `collapseWhitespace` | `indexOfChars` |
+
+||||||
 |:-----------|:-----------|:-----------------------|:---------------------|:---------------|
+| `allAscii` | `collapse` | `collapseControlChars` | `collapseWhitespace` | `indexOfChars` |
 | `lastIndexNotOf` | `numSharedChars` | `removeChars`          | `removeCrLf`         | `replaceChars` |
 | `retainAllChars` | `strip`    | `stripAndCollapse`     | `stripNonDigits`     |
 
@@ -101,15 +105,17 @@ String lowerAndDigit = CharMatcher.JAVA_DIGIT.or(CharMatcher.JAVA_LOWER_CASE).re
 ## Obtaining CharMatchers
 Many needs can be satisfied by the provided `CharMatcher` constants:
 
-| <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#ANY'><code>ANY</code></a> | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#NONE'><code>NONE</code></a> | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#WHITESPACE'><code>WHITESPACE</code></a> | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#BREAKING_WHITESPACE'><code>BREAKING_WHITESPACE</code></a> | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#INVISIBLE'><code>INVISIBLE</code></a> |
+||||||
 |:--------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#ANY'><code>ANY</code></a> | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#NONE'><code>NONE</code></a> | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#WHITESPACE'><code>WHITESPACE</code></a> | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#BREAKING_WHITESPACE'><code>BREAKING_WHITESPACE</code></a> | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#INVISIBLE'><code>INVISIBLE</code></a> |
 | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#DIGIT'><code>DIGIT</code></a> | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#JAVA_LETTER'><code>JAVA_LETTER</code></a> | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#JAVA_DIGIT'><code>JAVA_DIGIT</code></a> | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#JAVA_LETTER_OR_DIGIT'><code>JAVA_LETTER_OR_DIGIT</code></a> | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#JAVA_ISO_CONTROL'><code>JAVA_ISO_CONTROL</code></a> |
 | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#JAVA_LOWER_CASE'><code>JAVA_LOWER_CASE</code></a> | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#JAVA_UPPER_CASE'><code>JAVA_UPPER_CASE</code></a> | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#ASCII'><code>ASCII</code></a>           | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#SINGLE_WIDTH'><code>SINGLE_WIDTH</code></a>               |                                                                                                                                                               |
 
 Other common ways to obtain a `CharMatcher` include:
 
-| <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#anyOf(java.lang.CharSequence)'><code>anyOf(CharSequence)</code></a> | Specify all the characters you wish matched.  For example, `CharMatcher.anyOf("aeiou")` matches lowercase English vowels. |
+|Method|Description|
 |:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------|
+| <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#anyOf(java.lang.CharSequence)'><code>anyOf(CharSequence)</code></a> | Specify all the characters you wish matched.  For example, `CharMatcher.anyOf("aeiou")` matches lowercase English vowels. |
 | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#is(char)'><code>is(char)</code></a>                                 | Specify exactly one character to match.                                                                                   |
 | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#inRange(char, char)'><code>inRange(char, char)</code></a>           | Specify a range of characters to match, e.g. `CharMatcher.inRange('a', 'z')`.                                             |
 
@@ -118,8 +124,9 @@ Additionally, `CharMatcher` has <a href='http://google.github.io/guava/releases/
 ## Using CharMatchers
 `CharMatcher` provides a [wide variety](http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#method_summary) of methods to operate on occurrences of the specified characters in any `CharSequence`.  There are more methods provided than we can list here, but some of the most commonly used are:
 
-| <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#collapseFrom(java.lang.CharSequence, char)'><code>collapseFrom(CharSequence, char)</code></a> | Replace each group of consecutive matched characters with the specified character.  For example, `WHITESPACE.collapseFrom(string, ' ')` collapses whitespaces down to a single space. |
+|Method|Description|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#collapseFrom(java.lang.CharSequence, char)'><code>collapseFrom(CharSequence, char)</code></a> | Replace each group of consecutive matched characters with the specified character.  For example, `WHITESPACE.collapseFrom(string, ' ')` collapses whitespaces down to a single space. |
 | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#matchesAllOf(java.lang.CharSequence)'><code>matchesAllOf(CharSequence)</code></a>             | Test if this matcher matches all characters in the sequence.  For example, `ASCII.matchesAllOf(string)` tests if all characters in the string are ASCII.                              |
 | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#removeFrom(java.lang.CharSequence)'><code>removeFrom(CharSequence)</code></a>                 | Removes matching characters from the sequence.                                                                                                                                        |
 | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/base/CharMatcher.html#retainFrom(java.lang.CharSequence)'><code>retainFrom(CharSequence)</code></a>                 | Removes all non-matching characters from the sequence.                                                                                                                                |

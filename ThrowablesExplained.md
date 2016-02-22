@@ -34,7 +34,7 @@ Here are quick summaries of the propagation methods provided by Guava:
 
 ### Emulating Java 7 multi-catch and rethrow
 
-Typically, if a caller wants to let an exception propagate up the stack, he doesn't need a `catch` block at all. Since he's not going to recover from the exception, he probably shouldn't be logging it or taking other action. He may want to perform some cleanup, but usually that cleanup needs to happen regardless of whether the operation succeeded, so it ends up in a `finally` block. However, a `catch` block with a rethrow is sometimes useful: Maybe the caller must update a failure count before propagating an exception, or maybe he will propagate the exception only conditionally,
+Typically, if you want to let an exception propagate up the stack, you don't need a `catch` block at all. Since you're not going to recover from the exception, you probably shouldn't be logging it or taking other action. You may want to perform some cleanup, but usually that cleanup needs to happen regardless of whether the operation succeeded, so it ends up in a `finally` block. However, a `catch` block with a rethrow is sometimes useful: Maybe you have to update a failure count before propagating an exception, or maybe you want to propagate the exception only conditionally,
 
 Catching and rethrowing an exception is straightforward when dealing with only one kind of exception. Where it gets messy is when dealing with multiple kinds of exceptions:
 

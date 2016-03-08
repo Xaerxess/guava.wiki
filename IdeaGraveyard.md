@@ -10,7 +10,7 @@ Tuple types are awful obfuscators.  Tuples obfuscate what the fields actually me
 
 [StackOverflow](http://stackoverflow.com/questions/156275/what-is-the-equivalent-of-the-c-pairl-r-in-java/156685#156685) has some explanation here, too.
 
-Instead, we released [AutoValue](http://goo.gl/Ter394). This makes it easy to just create your own proper value classes.
+Instead, we released [AutoValue](https://github.com/google/auto/tree/master/value). This makes it easy to just create your own proper value classes.
 
 ### Functions/Predicates for n >= 2 inputs
 

@@ -21,7 +21,7 @@ Most users will prefer to use <a href='http://google.github.io/guava/releases/sn
 
 Corresponding to the JDK <a href='http://docs.oracle.com/javase/1.5.0/docs/api/java/util/concurrent/ExecutorService.html#submit(java.util.concurrent.Callable)'><code>ExecutorService.submit(Callable)</code></a> approach to initiating an asynchronous computation, Guava provides the <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/util/concurrent/ListeningExecutorService.html'><code>ListeningExecutorService</code></a> interface, which returns a `ListenableFuture` wherever `ExecutorService` would return a normal `Future`.  To convert an `ExecutorService` to a `ListeningExecutorService`, just use <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/util/concurrent/MoreExecutors.html#listeningDecorator(java.util.concurrent.ExecutorService)'><code>MoreExecutors.listeningDecorator(ExecutorService)</code></a>.
 
-```
+```java
 ListeningExecutorService service = MoreExecutors.listeningDecorator(Executors.newFixedThreadPool(10));
 ListenableFuture<Explosion> explosion = service.submit(new Callable<Explosion>() {
   public Explosion call() {
@@ -48,7 +48,7 @@ If you must convert a `Future` provided by another API to an `ListenableFuture`,
 # Application
 The most important reason to use `ListenableFuture` is that it becomes possible to have complex chains of asynchronous operations.
 
-```
+```java
 ListenableFuture<RowKey> rowKeyFuture = indexService.lookUp(query);
 AsyncFunction<RowKey, QueryResult> queryFunction =
   new AsyncFunction<RowKey, QueryResult>() {
@@ -72,7 +72,7 @@ When several operations should begin as soon as another operation starts -- "fan
 
 `*` An <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/util/concurrent/AsyncFunction.html'><code>AsyncFunction&lt;A, B&gt;</code></a> provides one method, `ListenableFuture<B> apply(A input)`.  It can be used to asynchronously transform a value.
 
-```
+```java
 List<ListenableFuture<QueryResult>> queries;
 // The queries go to all different data centers, but we want to wait until they're all done or failed.
 

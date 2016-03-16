@@ -120,7 +120,7 @@ Besides the methods covered above and in the functional idioms [[article|Functio
 <tr><td> <code>ImmutableSet</code> </td><td> <a href='http://google.github.io/guava/releases/12.0/api/docs/com/google/common/collect/FluentIterable.html#toImmutableSet()'><code>toImmutableSet()</code></a> </td></tr>
 <tr><td> <code>ImmutableSortedSet</code> </td><td> <a href='http://google.github.io/guava/releases/12.0/api/docs/com/google/common/collect/FluentIterable.html#toImmutableSortedSet(java.util.Comparator)'><code>toImmutableSortedSet(Comparator)</code></a> </td></tr></tbody></table>
 
-<h1>Lists
+### Lists
 In addition to static constructor methods and functional programming methods, <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Lists.html'><code>Lists</code></a> provides a number of valuable utility methods on `List` objects.
 
 | Method | Description |

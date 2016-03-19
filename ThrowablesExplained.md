@@ -99,7 +99,7 @@ This pattern (or similar variants like `throw new RuntimeException(t)`) shows up
 
 ### Controversial: Converting checked exceptions to unchecked exceptions
 
-In principle, unchecked exceptions indicate bugs, and checked exceptions indicate problems outside your control (Here's a [similar taxonomy](https://blogs.msdn.microsoft.com/ericlippert/2008/09/10/vexing-exceptions/).). In practice, even the JDK sometimes [gets](http://docs.oracle.com/javase/6/docs/api/java/lang/Object.html#clone%28%29) [it](http://docs.oracle.com/javase/6/docs/api/java/lang/Integer.html#parseInt%28java.lang.String%29) [wrong](http://docs.oracle.com/javase/6/docs/api/java/net/URI.html#URI%28java.lang.String%29) (or at least, for some methods, [no answer is right for everyone](http://docs.oracle.com/javase/6/docs/api/java/net/URI.html#create%28java.lang.String%29)).
+In principle, unchecked exceptions indicate bugs, and checked exceptions indicate problems outside your control. (Here's a [similar taxonomy](https://blogs.msdn.microsoft.com/ericlippert/2008/09/10/vexing-exceptions/).) In practice, even the JDK sometimes [gets](http://docs.oracle.com/javase/6/docs/api/java/lang/Object.html#clone%28%29) [it](http://docs.oracle.com/javase/6/docs/api/java/lang/Integer.html#parseInt%28java.lang.String%29) [wrong](http://docs.oracle.com/javase/6/docs/api/java/net/URI.html#URI%28java.lang.String%29) (or at least, for some methods, [no answer is right for everyone](http://docs.oracle.com/javase/6/docs/api/java/net/URI.html#create%28java.lang.String%29)).
 
 As a result, callers occasionally have to translate between exception types:
 

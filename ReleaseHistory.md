@@ -1,7 +1,7 @@
 | Release | Date | javadoc | API changes |
 |:--------|:-----|:--------|:------------|
-| `r01*%` | 2009-09-15 | [javadoc](http://google.github.io/guava/releases/1.0/api/docs/) |             |
-| `r02*`  | 2010-01-04 | [javadoc](http://google.github.io/guava/releases/2.0/api/docs/) |             |
+| `r01%` | 2009-09-15 | [javadoc](http://google.github.io/guava/releases/1.0/api/docs/) |             |
+| `r02`  | 2010-01-04 | [javadoc](http://google.github.io/guava/releases/2.0/api/docs/) |             |
 | `r03`   | 2010-04-09 | [javadoc](http://google.github.io/guava/releases/3.0/api/docs/) |             |
 | `r04`   | 2010-04-27 | [javadoc](http://google.github.io/guava/releases/4.0/api/docs/) | [API changes](http://google.github.io/guava/releases/4.0/api/diffs/) |
 | `r05`   | 2010-05-28 | [javadoc](http://google.github.io/guava/releases/5.0/api/docs/) | [API changes](http://google.github.io/guava/releases/5.0/api/diffs/) |
@@ -20,8 +20,6 @@
 | [[18.0|Release18]] | 2014-08-25 | [javadoc](http://google.github.io/guava/releases/18.0/api/docs/) | [API changes](http://google.github.io/guava/releases/18.0/api/diffs/) |
 | [[19.0|Release19]] | 2015-12-09 | [javadoc](http://google.github.io/guava/releases/19.0/api/docs/) | [API changes](http://google.github.io/guava/releases/19.0/api/diffs/) |
 
-`*` source release only
+% did not include Google Collections, which existed separately at that time
 
-% did not include Google Collections
-
-Note: Releases 1 through 11 required JDK 1.5.  Releases 12 and on require JDK 1.6.
+Note: Releases 1.0 through 11.0 require JDK 1.5 or newer. Releases 12.0 through 20.0 require JDK 1.6 or newer. Release 21.0 is expected to require JDK 1.8 or newer.

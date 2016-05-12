@@ -285,8 +285,9 @@ multiset2.isEmpty(); // returns true
 
 Other utilities in `Multisets` include:
 
+|   |   |
+|---|---|
 | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Multisets.html#copyHighestCountFirst(com.google.common.collect.Multiset)'><code>copyHighestCountFirst(Multiset)</code></a> | Returns an immutable copy of the multiset that iterates over elements in descending frequency order. |
-|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------|
 | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Multisets.html#unmodifiableMultiset(com.google.common.collect.Multiset)'><code>unmodifiableMultiset(Multiset)</code></a> | Returns an unmodifiable view of the multiset.                                                        |
 | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/collect/Multisets.html#unmodifiableSortedMultiset(com.google.common.collect.SortedMultiset)'><code>unmodifiableSortedMultiset(SortedMultiset)</code></a> | Returns an unmodifiable view of the sorted multiset.                                                 |
 

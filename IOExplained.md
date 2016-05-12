@@ -24,10 +24,10 @@ It's common to create I/O utility methods that help you to avoid dealing with st
 
 To address this, Guava has a set of abstractions over different types of data sources and sinks. A source or sink is a resource of some sort that you know how to open a new stream to, such as a `File` or `URL`. Sources are readable, while sinks are writable. Additionally, sources and sinks are broken down according to whether you are dealing with `byte` or `char` data.
 
-| | **Bytes** | **Chars** |
-|:|:----------|:----------|
-| **Reading** | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/io/ByteSource.html'><code>ByteSource</code></a> | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/io/CharSource.html'><code>CharSource</code></a> |
-| **Writing** | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/io/ByteSink.html'><code>ByteSink</code></a> | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/io/CharSink.html'><code>CharSink</code></a> |
+|    | **Bytes** | **Chars** |
+|:---|:----------|:----------|
+| **Reading**    | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/io/ByteSource.html'><code>ByteSource</code></a> | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/io/CharSource.html'><code>CharSource</code></a> |
+| **Writing**    | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/io/ByteSink.html'><code>ByteSink</code></a> | <a href='http://google.github.io/guava/releases/snapshot/api/docs/com/google/common/io/CharSink.html'><code>CharSink</code></a> |
 
 The advantage of these APIs is that they provide a common set of operations. Once you've wrapped your data source as a `ByteSource`, for example, you get the same set of methods no matter what that source happens to be.
 
